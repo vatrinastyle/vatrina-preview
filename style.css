@@ -409,3 +409,5 @@ body:has(.drawer.open) .cartbar{display:none}
 .group-head{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
 .gmore{margin-inline-start:auto;font-size:.82rem;color:#5b2437;text-decoration:none;border-bottom:1px solid rgba(91,36,55,.35);padding-bottom:1px;white-space:nowrap}
 .gmore:hover{color:#3b2b21;border-bottom-color:#3b2b21}
+.gmore-btn{display:block;margin:18px auto 6px;padding:11px 22px;border:1px solid currentColor;border-radius:999px;background:transparent;font:inherit;font-weight:600;cursor:pointer}
+.gmore-btn .grest{opacity:.65;font-weight:400;font-size:.85em}

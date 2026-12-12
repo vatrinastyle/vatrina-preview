@@ -298,6 +298,8 @@
     return true;
   };
 
+  var PAGE = 24;
+  var shown = {};
   var render = function () {
     var list = CAT.filter(match);
     var secs = SEC.filter(function (s) { return state.sec === 'الكل' || s === state.sec; });
@@ -313,8 +315,12 @@
         if (empty && !state.q && !state.size && !state.price) out += grp ? soonGroup(s, grp.children) : soon(s);
         return;
       }
+      var lim = shown[s] || PAGE;
+      var vis = items.slice(0, lim);
+      var rest = items.length - vis.length;
+      var moreBtn = rest > 0 ? '<button type="button" class="gmore-btn" data-more="' + esc(s) + '">عرض المزيد <b>+' + ar(Math.min(PAGE, rest)) + '</b> <span class="grest">(' + ar(vis.length) + ' من ' + ar(items.length) + ')</span></button>' : '';
       out += '<section class="group" data-group="' + esc(s) + '"><div class="group-head"><h3>' + esc(s) + '</h3><span class="gcount">' + ar(items.length) + ' قطعة</span>' + (state.sec === 'الكل' ? '<a class="gmore" href="?sec=' + encodeURIComponent(s) + '#collection">شوفي القسم كله</a>' : '') + '</div>' +
-        '<div class="catalog">' + items.map(cardHtml).join('') + '</div></section>';
+        '<div class="catalog">' + vis.map(cardHtml).join('') + '</div>' + moreBtn + '</section>';
     });
     if (!out) out = '<p class="nores">مفيش حاجة بالفلتر ده. <button type="button" id="noRes">امسحي الفلاتر</button></p>';
     body.innerHTML = out;
@@ -326,7 +332,16 @@
     if (nr) nr.addEventListener('click', clear);
   };
 
+  body.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-more]');
+    if (!b) return;
+    var sec = b.getAttribute('data-more');
+    shown[sec] = (shown[sec] || PAGE) + PAGE;
+    render();
+  });
+
   var clear = function () {
+    shown = {};
     state = { sec: 'الكل', q: '', size: '', price: '' };
     var q = document.getElementById('qSearch'), sz = document.getElementById('qSize'), pr = document.getElementById('qPrice');
     if (q) q.value = ''; if (sz) sz.value = ''; if (pr) pr.value = '';
@@ -337,6 +352,7 @@
   sbar.addEventListener('click', function (e) {
     var b = e.target.closest('[data-sec]'); if (!b) return;
     state.sec = b.dataset.sec;
+    shown = {};
     refreshBar();
     render();
     col.scrollIntoView({ behavior: 'smooth', block: 'start' });
