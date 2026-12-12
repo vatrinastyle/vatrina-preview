@@ -1,0 +1,316 @@
+<!doctype html><html lang="ar-EG" dir="rtl"><head><base href="../"><script>window.__PRODUCT__="kitchen-902";</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-03GPKN62GQ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-03GPKN62GQ',{anonymize_ip:true});</script>
+<title>سجاد مطبخ ٩٠٢ | Vatrina</title><meta name="description" content="نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول."><meta property="og:type" content="website"><meta property="og:site_name" content="Vatrina"><meta property="og:title" content="سجاد مطبخ ٩٠٢ | Vatrina"><meta property="og:description" content="نفس التصميم على ٣ خامات: سوفت، بامبو، وهامر. اختاري الخامة والمقاس والسعر بيظهر على طول."><meta property="og:url" content="https://vatrinastyle.github.io/vatrina-preview/p/kitchen-902.html"><meta name="theme-color" content="#5b2437"><link rel="canonical" href="https://vatrinastyle.github.io/vatrina-preview/p/kitchen-902.html"><link rel="preload" href="fonts/amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/tajawal-400-arabic.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css?v=1677f31e"></head><body>
+<div class="rajab-bar" role="note">
+  <p class="rb-top">رَجَب ١٤٤٨</p>
+  <p class="rb-main">من الأشهر الحُرُم <span class="rb-d"></span> أهلاً بيكي في ڤاترينا</p>
+  <span class="rb-orn" aria-hidden="true"></span>
+</div>
+<a class="skip" href="#content">انتقلي للمحتوى</a><header class="site wrap"><a href="./" class="wordmark" aria-label="ڤاترينا، الرئيسية"><span class="wm">Vatrina</span></a><nav aria-label="التصفح"><a href="./#collection">التشكيلة</a><a href="about.html">عن فاترينا</a><a href="shipping.html">الشحن والتوصيل</a></nav><a class="contact" href="contact.html">تواصلي معنا</a></header><main id="content"></main><footer><div class="wrap footer"><a href="./" class="wordmark"><span class="wm">Vatrina</span></a><p>ڤاترينا · ملابس نسائية بالطلب. المقاسات والتوصيل بيتفقوا معاكي على واتساب.</p><p class="fship">التوصيل بياخد أسبوع · رسوم التوصيل حسب المكان</p><nav class="fnav" aria-label="روابط الموقع"><a href="./#collection">التشكيلة</a><a href="about.html">عن فاترينا</a><a href="shipping.html">الشحن والتوصيل</a><a href="contact.html">تواصلي معنا</a><a href="https://www.facebook.com/share/1EFm9WcFsN/" target="_blank" rel="noopener">فيسبوك</a><a href="https://wa.me/201022648899" target="_blank" rel="noopener">واتساب</a></nav><p class="site-date" id="site-date"></p></div></footer><script src="prices.js?v=1677f31e"></script><script src="site.js?v=1677f31e"></script><script src="variants.js?v=1677f31e"></script><script src="catalog.js?v=1677f31e"></script><script>A={};const src=n=>A[n]||n;</script><script src="assets-1.js?v=1677f31e"></script><script src="assets-2.js?v=1677f31e"></script><script src="assets-3.js?v=1677f31e"></script><script src="assets-4.js?v=1677f31e"></script><script src="assets-5.js?v=1677f31e"></script><script src="assets-6.js?v=1677f31e"></script><script src="assets-7.js?v=1677f31e"></script><script>'use strict';
+
+const root = document.querySelector('#content');
+const current = window.__PRODUCT__ || new URLSearchParams(location.search).get('product');
+const product = catalog.find(item => item.slug === current);
+const photo = (p, eager = false) => `<img src="${src(p.photo)}" alt="${p.name}" ${eager ? '' : 'loading="lazy"'} decoding="async">`;
+const VAR = window.VARIANTS || {};
+const variantsOf = p => Array.isArray(VAR[p.slug]) ? VAR[p.slug].filter(v => v && v.name) : [];
+const dotsFor = p => { const vs = variantsOf(p); if (vs.length < 2) return '';
+  return `<div class="dots" role="group" aria-label="الألوان">${vs.map((v, i) => `<button type="button" class="sw${i === 0 ? ' on' : ''}" data-vi="${i}" aria-pressed="${i === 0}" aria-label="${v.name}"></button>`).join('')}</div><p class="vname">اللون: ${vs[0].name}</p>` };
+const card = p => `<article class="card" data-slug="${p.slug}"><a href="p/${p.slug}.html"><div class="product-image">${photo(p)}</div><div class="card-copy"><h3>${p.name}</h3><bdi class="price">${p.price}</bdi></div></a>${dotsFor(p)}</article>`;
+const steps = `<section class="order" id="order"><div class="wrap"><p class="kicker">من التشكيلة لحد بابك</p><h2>الطلب في ٣ خطوات</h2><ol><li><span>٠١</span><strong>اختاري القطعة</strong><p>شوفي الخامة والمقاس والسعر.</p></li><li><span>٠٢</span><strong>ابعتي طلبك</strong><p>الزر بيفتح رسالة بالمنتج على واتساب.</p></li><li><span>٠٣</span><strong>نأكد معاكي</strong><p>نتفق على التوفّر والتوصيل قبل تأكيد الطلب.</p></li></ol></div></section>`;
+
+if (product) {
+  document.title = `${product.name} | ڤاترينا`;
+  root.innerHTML = `<div class="wrap detail"><nav class="crumb" aria-label="مسار الصفحة"><a href="./">الرئيسية</a><span aria-hidden="true">/</span><a href="./#collection">${product.category}</a></nav><div class="detail-grid"><figure class="detail-image">${photo(product, true)}</figure><div class="detail-copy"><p class="kicker">${product.category}${product.code ? `<span class="dot" aria-hidden="true">·</span>كود <bdi>${product.code}</bdi>` : ''}</p><h1>${product.name}</h1><bdi class="detail-price">${product.price}</bdi>${product.description ? `<p class="description">${product.description}</p>` : ''}<p class="size-label">المقاسات حسب الكتالوج</p><ul class="sizes">${product.sizes.map(x => `<li><bdi>${x}</bdi></li>`).join('')}</ul><p class="size-note">المقاس والتوصيل بيتأكدوا معاكي على واتساب.</p><div class="order-box"><a class="button" href="${product.whatsapp}" target="_blank" rel="noopener">اطلبي على واتساب</a></div><p class="fine">الزر بيفتح رسالة جاهزة. مفيش طلب بيتبعت تلقائي.</p></div></div></div><section class="wrap collection related"><p class="kicker">من نفس التشكيلة</p><h2>ممكن يعجبك كمان</h2><div class="catalog">${(() => { const same = catalog.filter(x => x !== product && x.category === product.category); const other = catalog.filter(x => x !== product && x.category !== product.category); const pick = same.slice(0, 8); if (pick.length < 4) pick.push(...other.slice(0, 4 - pick.length)); return pick.map(card).join(''); })()}</div></section>`;
+} else {
+  root.innerHTML = `<section class="hero wrap"><div class="hero-text"><p class="kicker">تشكيلة ڤاترينا<span class="dot" aria-hidden="true">·</span>ملابس نسائية</p><h1>ستايل على <br>مزاجك<span class="dot" aria-hidden="true">.</span></h1><p class="hero-lead">من البيجامات المريحة للإسدالات الستان، اختاري اللي يشبهك واطلبيه بسهولة على واتساب.</p><a class="button" href="#collection">اكتشفي التشكيلة</a></div><figure class="hero-image"><img src="${src('hero')}" alt="قماش ساتان وردي وشنطة بلون خمري من صور متجر ڤاترينا" fetchpriority="high"></figure></section><section class="wrap collection" id="collection"><div class="section-head"><p class="kicker">اختيارات ڤاترينا</p><h2>تشكيلة مختارة</h2><p class="section-note">كل قطعة بسعرها، والطلب على واتساب.</p></div></section>${steps}`;
+  root.addEventListener('click', e => {
+    const b = e.target.closest('.sw');
+    if (!b) return;
+    e.preventDefault();
+    const art = b.closest('.card');
+    const vs = art ? variantsOf({ slug: art.dataset.slug }) : [];
+    const v = vs[Number(b.dataset.vi)];
+    if (!v) return;
+    const img = art.querySelector('.product-image img');
+    if (img && v.img) img.src = src(v.img);
+    const nm = art.querySelector('.vname');
+    if (nm) nm.textContent = 'اللون: ' + v.name;
+    for (const s of art.querySelectorAll('.sw')) { const on = s === b; s.classList.toggle('on', on); s.setAttribute('aria-pressed', String(on)); }
+  });
+}
+</script><script>(function(){var el=document.getElementById('site-date');if(!el)return;var d=new Date();try{var h=new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura',{day:'numeric',month:'long',year:'numeric'}).format(d);var g=new Intl.DateTimeFormat('ar-EG',{day:'numeric',month:'long',year:'numeric'}).format(d);el.textContent=h+' · '+g}catch(e){el.textContent=new Intl.DateTimeFormat('ar-EG',{dateStyle:'long'}).format(d)}})();</script>
+<script>
+(function(){
+'use strict';
+var KEY='vp_cart', SITE=(window.SITE||{}), WA=SITE.whatsapp||'201022648899', SHIP=SITE.shipNote||'الأسعار لا تشمل التوصيل.';
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function num(slug){var v=(window.PRICES||{})[slug];return typeof v==='number'?v:null}
+function fmt(n){var d=String(n),s='',c=0;for(var i=d.length-1;i>=0;i--){s=d[i]+s;if(++c%3===0&&i>0)s='٬'+s}return s.replace(/[0-9]/g,function(x){return '٠١٢٣٤٥٦٧٨٩'[+x]})+' ج.م'}
+function ar(n){return String(n).replace(/[0-9]/g,function(x){return '٠١٢٣٤٥٦٧٨٩'[+x]})}
+function item(slug){return catalog.filter(function(p){return p.slug===slug})[0]}
+function pu(n,q){return (fmt(n)+' × '+ar(q)).replace(/ /g,'\u00A0')}
+function colTxt(p,c){return (c && String(p.name||'').indexOf(c)===-1)?c:''}
+function load(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(cart))}catch(e){}}
+var cart=load();
+var CKEY='vp_customer';
+function loadCust(){try{return JSON.parse(localStorage.getItem(CKEY)||'{}')}catch(e){return {}}}
+var cust=loadCust();
+function saveCust(){try{localStorage.setItem(CKEY,JSON.stringify(cust))}catch(e){}}
+var GOVS=['القاهرة','الجيزة','الإسكندرية','الدقهلية','الشرقية','القليوبية','المنوفية','الغربية','كفر الشيخ','البحيرة','دمياط','بورسعيد','الإسماعيلية','السويس','شمال سيناء','جنوب سيناء','الفيوم','بني سويف','المنيا','أسيوط','سوهاج','قنا','الأقصر','أسوان','البحر الأحمر','الوادي الجديد','مطروح'];
+function validPhone(p){return /^01[0-9]{9}$/.test(String(p||'').replace(/\s|-/g,'').trim())}
+function esc(v){return String(v==null?'':v).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}
+function formHtml(){
+  var g=GOVS.map(function(x){return '<option value="'+x+'"'+(cust.gov===x?' selected':'')+'>'+x+'</option>'}).join('');
+  return '<div class="cform" id="custForm">'+
+    '<label class="fld"><span class="lbl">الاسم <span class="st">*</span></span><input type="text" data-f="name" autocomplete="name" value="'+esc(cust.name)+'"></label>'+
+    '<label class="fld"><span class="lbl">رقم الموبايل <span class="st">*</span></span><input type="tel" inputmode="numeric" data-f="phone" autocomplete="tel" placeholder="01xxxxxxxxx" value="'+esc(cust.phone)+'"></label>'+
+    '<label class="fld"><span class="lbl">المحافظة <span class="st">*</span></span><select data-f="gov"><option value="">اختاري المحافظة</option>'+g+'</select></label>'+
+    '<label class="fld"><span class="lbl">العنوان <span class="st">*</span></span><textarea data-f="addr" rows="2" autocomplete="street-address">'+esc(cust.addr)+'</textarea></label>'+
+    '<label class="fld"><span class="lbl">ملاحظات (اختياري)</span><input type="text" data-f="note" value="'+esc(cust.note)+'"></label>'+
+    '<p class="ferr" id="custErr" hidden></p>'+
+  '</div>';
+}
+function checkCust(){
+  var e=[];
+  if(!String(cust.name||'').trim())e.push('الاسم');
+  if(!validPhone(cust.phone))e.push('رقم الموبايل');
+  if(!cust.gov)e.push('المحافظة');
+  if(!String(cust.addr||'').trim())e.push('العنوان');
+  return e;
+}
+function bindForm(total,hasUnpriced){
+  var form=$('#custForm'); if(!form)return;
+  $$('[data-f]',form).forEach(function(el){
+    el.oninput=el.onchange=function(){
+      cust[el.dataset.f]=el.value; saveCust();
+      var fld=el.closest('.fld'); if(fld)fld.classList.remove('bad');
+      var er=$('#custErr'); if(er)er.hidden=true;
+      var m=buildMsg(total,hasUnpriced);
+      var a=$('#waSend'); if(a)a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(m);
+      var p=$('#waPrev'); if(p)p.textContent=m;
+    };
+  });
+  var a=$('#waSend');
+  if(a)a.addEventListener('click',function(ev){
+    var errs=checkCust();
+    if(!errs.length)return;
+    ev.preventDefault();
+    $$('[data-f]',form).forEach(function(el){
+      var f=el.dataset.f;
+      var bad=(f==='name'&&!String(cust.name||'').trim())||(f==='phone'&&!validPhone(cust.phone))||(f==='gov'&&!cust.gov)||(f==='addr'&&!String(cust.addr||'').trim());
+      var fld=el.closest('.fld'); if(fld)fld.classList.toggle('bad',bad);
+    });
+    var er=$('#custErr');
+    if(er){
+      var t='كمّلي البيانات المطلوبة الأول: '+errs.join('، ')+'.';
+      if(String(cust.phone||'').trim() && !validPhone(cust.phone))t='رقم الموبايل لازم يكون ١١ رقم ويبدأ بـ ٠١. '+t;
+      er.hidden=false; er.textContent=t;
+    }
+    form.scrollIntoView({block:'center'});
+  });
+}
+
+/* ---------- header button ---------- */
+var head=$('header.site');
+var btn=document.createElement('button');
+btn.type='button';btn.className='cartbtn';btn.id='cartBtn';
+btn.innerHTML='<b>السلة</b><span class="n" id="cartCount">٠</span>';
+var contact=$('.contact',head);
+head.insertBefore(btn,contact||null);
+
+/* ---------- drawer ---------- */
+var dr=document.createElement('section');
+dr.className='drawer';dr.id='cartDrawer';
+dr.setAttribute('aria-label','السلة');
+dr.innerHTML='<div class="dhead"><h2>سلتك</h2><button class="dclose" type="button" id="cartClose" aria-label="قفل السلة">×</button></div>'+
+ '<div id="cartBody"><p class="cempty">بتحمّل السلة…</p></div>'+
+ '<div id="cartFoot"></div>';
+document.body.appendChild(dr);
+$('#cartClose').onclick=function(){dr.classList.remove('open')};
+btn.onclick=function(){dr.classList.add('open');render()};
+
+/* ---------- card actions ---------- */
+$$('.card').forEach(function(art){
+  var slug=art.dataset.slug, p=item(slug); if(!p)return;
+  var vs=(window.VARIANTS&&window.VARIANTS[slug])||[];
+  if(vs.length>1){
+    art.dataset.color='';
+    var first=$('.sw',art); if(first)first.classList.remove('on');
+    var nm=$('.vname',art); if(nm)nm.textContent='اختاري اللون';
+  }
+  var box=document.createElement('div'); box.className='card-actions';
+  if(num(slug)===null){
+    var q='مرحبا ڤاترينا 🤍 عايزة أعرف سعر: '+p.name;
+    box.innerHTML='<a class="mini-link" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(q)+'">اسألي عن السعر على واتساب</a>';
+  }else{
+    box.innerHTML='<button class="mini-link add" type="button">أضيفي للسلة</button><span class="hint-inline" hidden>اختاري اللون الأول</span>';
+    var add=$('.add',box);
+    add.onclick=function(){
+      var need=((window.VARIANTS&&window.VARIANTS[slug])||[]).length>1 && !art.dataset.color;
+      if(need){
+        var d=$('.dots',art); if(d)d.classList.add('need');
+        var hint=$('.hint-inline',box); if(hint)hint.hidden=false;
+        return;
+      }
+      addTo(slug,art.dataset.color||'');
+      var hint2=$('.hint-inline',box); if(hint2)hint2.hidden=true;
+      var d2=$('.dots',art); if(d2)d2.classList.remove('need');
+      dr.classList.add('open'); render();
+    };
+  }
+  art.appendChild(box);
+});
+
+/* track chosen colour from the existing dots */
+document.addEventListener('click',function(e){
+  var b=e.target.closest && e.target.closest('.sw'); if(!b)return;
+  var art=b.closest('.card'); if(!art)return;
+  var nm=$('.vname',art);
+  art.dataset.color=(nm?nm.textContent.replace(/^اللون:\s*/,'').trim():'');
+  var d=$('.dots',art); if(d)d.classList.remove('need');
+  var hint=$('.hint-inline',art.closest('.card')); if(hint)hint.hidden=true;
+},true);
+
+function addTo(slug,color){
+  var ex=cart.filter(function(it){return it.slug===slug&&(it.color||'')===(color||'')})[0];
+  if(ex){ex.qty+=1}else{cart.push({slug:slug,color:color||'',qty:1})}
+  persist();count();
+}
+function count(){
+  var n=cart.reduce(function(a,b){return a+b.qty},0);
+  var el=$('#cartCount'); if(el)el.textContent=ar(n);
+}
+function render(){
+  var body=$('#cartBody'), foot=$('#cartFoot');
+  if(!body)return;
+  if(!cart.length){
+    body.innerHTML='<p class="cempty">السلة فاضية. اختاري قطعة من التشكيلة وهتلاقيها هنا.</p>';
+    foot.innerHTML='';
+    return;
+  }
+  var total=0, hasUnpriced=false, rows='';
+  cart.forEach(function(it,i){
+    var p=item(it.slug)||{name:it.slug};
+    var n=num(it.slug);
+    if(n===null)hasUnpriced=true; else total+=n*it.qty;
+    rows+='<div class="crow"><div class="cn">'+p.name+'</div>'+
+      (colTxt(p,it.color)?'<div class="cc">اللون: '+colTxt(p,it.color)+'</div>':'')+
+      '<div class="cp">'+(n===null?'السعر يتحدد على واتساب':pu(n,it.qty))+'</div>'+
+      '<div class="qty"><button type="button" class="rm" data-rm="'+i+'" aria-label="شيل">×</button>'+
+      '<button type="button" data-dec="'+i+'" aria-label="أقل">−</button><span>'+ar(it.qty)+'</span>'+
+      '<button type="button" data-inc="'+i+'" aria-label="أكتر">+</button></div></div>';
+  });
+  body.innerHTML=rows;
+  var msg=buildMsg(total,hasUnpriced);
+  foot.innerHTML='<div class="ctotal"><span>الإجمالي</span><b>'+fmt(total)+'</b></div>'+
+    '<p class="shipnote">'+SHIP+'</p>'+
+    (hasUnpriced?'<p class="cnote">القطع اللي مكتوب عليها «السعر يتحدد على واتساب» مش محسوبة في الإجمالي، وبنأكد سعرها معاكي على واتساب.</p>':'')+
+    formHtml()+
+    '<a class="button wa" id="waSend" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(msg)+'">ابعتي الطلب على واتساب</a>'+
+    '<div class="waprev" id="waPrev">'+msg.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</div>';
+  bindForm(total,hasUnpriced);
+  $$('[data-inc]',body).forEach(function(b){b.onclick=function(){cart[+b.dataset.inc].qty+=1;persist();count();render()}});
+  $$('[data-dec]',body).forEach(function(b){b.onclick=function(){var it=cart[+b.dataset.dec];it.qty-=1;if(it.qty<1)cart.splice(+b.dataset.dec,1);persist();count();render()}});
+  $$('[data-rm]',body).forEach(function(b){b.onclick=function(){cart.splice(+b.dataset.rm,1);persist();count();render()}});
+}
+function buildMsg(total,hasUnpriced){
+  var L=['مرحبا ڤاترينا 🤍 حابة أطلب:'];
+  cart.forEach(function(it){
+    var p=item(it.slug)||{name:it.slug}, n=num(it.slug);
+    var ct=colTxt(p,it.color);
+    L.push('• '+p.name+(ct?' — '+ct:'')+' — '+(n===null?'السعر يتحدد على واتساب':pu(n,it.qty)));
+  });
+  L.push('');
+  L.push('الإجمالي: '+fmt(total));
+  if(hasUnpriced)L.push('(القطع اللي سعرها «السعر يتحدد على واتساب» مش داخلة في الإجمالي)');
+  L.push(String(SHIP).replace(/\.$/,''));
+  var C=[];
+  if(String(cust.name||'').trim())C.push('الاسم: '+String(cust.name).trim());
+  if(String(cust.phone||'').trim())C.push('الموبايل: '+String(cust.phone).trim());
+  if(cust.gov)C.push('المحافظة: '+cust.gov);
+  if(String(cust.addr||'').trim())C.push('العنوان: '+String(cust.addr).trim());
+  if(String(cust.note||'').trim())C.push('ملاحظات: '+String(cust.note).trim());
+  if(C.length){L.push('');L=L.concat(C)}
+  return L.join('\n');
+}
+
+/* ---------- product page ---------- */
+var cur=new URLSearchParams(location.search).get('product');
+var cp=cur?item(cur):null;
+if(cp){
+  var dprice=$('.detail-price');
+  if(dprice && !$('.detail-copy .shipnote')){
+    var sn=document.createElement('p');sn.className='shipnote';sn.textContent=SHIP;
+    dprice.parentNode.insertBefore(sn,dprice.nextSibling);
+  }
+  var obox=$('.detail-copy .order-box');
+  if(obox){
+    var nn=num(cp.slug);
+    if(nn===null){
+      var a0=$('a',obox);
+      if(a0){a0.textContent='اسألي عن السعر على واتساب';
+        a0.href='https://wa.me/'+WA+'?text='+encodeURIComponent('مرحبا ڤاترينا 🤍 عايزة أعرف سعر: '+cp.name);}
+    }else{
+      var vs=(window.VARIANTS&&window.VARIANTS[cp.slug])||[];
+      var wrap=document.createElement('div');
+      wrap.className='detail-cart';
+      var dots=vs.length>1?'<div class="drow"><div class="dots detail-dots">'+vs.map(function(v,i){return '<button type="button" class="sw" data-dvi="'+i+'" aria-label="'+v.name+'"></button>'}).join('')+'</div><p class="vname detail-vname">اختاري اللون</p></div>':'';
+      wrap.innerHTML=dots+'<span class="hint-inline" hidden>اختاري اللون الأول</span><button class="button add-detail" type="button">أضيفي للسلة</button>';
+      obox.parentNode.insertBefore(wrap,obox);
+      var chosen='';
+      $$('[data-dvi]',wrap).forEach(function(b){
+        b.onclick=function(){
+          chosen=vs[+b.dataset.dvi].name;
+          $$('[data-dvi]',wrap).forEach(function(x){x.classList.toggle('on',x===b)});
+          $('.detail-vname',wrap).textContent='اللون: '+chosen;
+          $('.hint-inline',wrap).hidden=true;
+        };
+      });
+      $('.add-detail',wrap).onclick=function(){
+        if(vs.length>1&&!chosen){$('.hint-inline',wrap).hidden=false;$('.detail-dots',wrap).classList.add('need');return}
+        addTo(cp.slug,chosen);dr.classList.add('open');render();
+      };
+    }
+  }
+}
+
+count();
+/* show the loading line first, then the real cart */
+setTimeout(render,60);
+})();
+</script>
+
+<script>(function(){var col=document.querySelector('#content #collection');if(!col)return;
+var s=document.createElement('section');s.className='rajab-pause';
+s.innerHTML='<p class="rp-kicker">رَجَب ١٤٤٨</p><h2>في رجب، خدي وقتك</h2><p>هدوء وسكينة، ولبس على مزاجك. اختاري القطعة اللي تحسّي إنها ليكي.</p><a class="rp-link" href="#collection">شوفي التشكيلة</a>';
+col.parentNode.insertBefore(s,col.nextSibling);})();</script>
+<script>
+(function(){
+  var S=window.SITE||{}; var root=document.querySelector('#content'); if(!root) return;
+  var setText=function(el,v){ if(el&&typeof v==='string'&&v.length) el.textContent=v; };
+  if(!location.search){
+    var k=root.querySelector('.hero-text .kicker');
+    if(k&&S.heroKicker) k.firstChild.nodeValue=S.heroKicker;
+    if(k&&S.heroKickerTail) k.lastChild.nodeValue=S.heroKickerTail;
+    var h1=root.querySelector('.hero-text h1');
+    if(h1&&S.heroTitle) h1.innerHTML=S.heroTitle+'<span class="dot" aria-hidden="true">.</span>';
+    setText(root.querySelector('.hero-text .hero-lead'),S.heroLead);
+    setText(root.querySelector('.hero-text .button'),S.heroCta);
+    setText(root.querySelector('.section-head .kicker'),S.sectionKicker);
+    setText(root.querySelector('.section-head h2'),S.sectionTitle);
+    setText(root.querySelector('.section-head .section-note'),S.sectionNote);
+  }
+  if(S.whatsapp){
+    Array.prototype.forEach.call(document.querySelectorAll('a[href*="wa.me/"]'),function(a){
+      if(/^https:\/\/wa\.me\/[0-9]+/.test(a.getAttribute('href'))){
+        a.setAttribute('href',a.getAttribute('href').replace(/wa\.me\/[0-9]+/,'wa.me/'+S.whatsapp));
+      }
+    });
+  }
+})();
+</script>
+<script src="v4.js?v=1677f31e"></script></body></html>
