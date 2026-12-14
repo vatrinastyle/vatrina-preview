@@ -18,6 +18,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+      - name: Install image tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick
       - name: Build webp copies of the product photos
         run: node scripts/webp.mjs
       - name: Generate catalog/prices/variants/site + product pages
