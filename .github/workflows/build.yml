@@ -4,7 +4,9 @@ on:
     paths:
       - 'products.json'
       - 'scripts/build.mjs'
+      - 'scripts/webp.mjs'
       - 'index.html'
+      - '.github/workflows/build.yml'
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,13 +18,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+      - name: Build webp copies of the product photos
+        run: node scripts/webp.mjs
       - name: Generate catalog/prices/variants/site + product pages
         run: node scripts/build.mjs
       - name: Commit generated files
         run: |
           git config user.name "vatrina-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog.js prices.js variants.js site.js sitemap.xml p
+          git add catalog.js prices.js variants.js site.js sitemap.xml p img/w index.html
           if git diff --staged --quiet; then echo "no changes"; else
             git commit -m "تحديث ملفات الموقع من products.json [skip ci]"
             git push

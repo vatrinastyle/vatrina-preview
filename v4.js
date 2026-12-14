@@ -300,30 +300,45 @@
 
   var PAGE = 24;
   var shown = {};
+  var firstPass = true, passNo = 0;
+  var idle = function (fn) { if (window.requestIdleCallback) requestIdleCallback(fn, { timeout: 1500 }); else setTimeout(fn, 120); };
+  var paint = function (parts) {
+    var my = ++passNo;
+    if (!firstPass) { body.innerHTML = parts.join(''); return; }
+    firstPass = false;
+    body.innerHTML = parts.slice(0, 2).join('');
+    var rest2 = parts.slice(2);
+    var pump = function () {
+      if (my !== passNo || !rest2.length) return;
+      body.insertAdjacentHTML('beforeend', rest2.splice(0, 2).join(''));
+      if (rest2.length) idle(pump);
+    };
+    if (rest2.length) idle(pump);
+  };
   var render = function () {
     var list = CAT.filter(match);
     var secs = SEC.filter(function (s) { return state.sec === 'الكل' || s === state.sec; });
     var extra = [];
     CAT.forEach(function (p) { if (SEC.indexOf(p.category) < 0 && extra.indexOf(p.category) < 0) extra.push(p.category); });
     secs = secs.concat(extra);
-    var out = '';
+    var parts = [];
     secs.forEach(function (s) {
       var items = list.filter(function (p) { return p.category === s; });
       if (!items.length) {
         var empty = countOf(s) === 0;
         var grp = GROUPS.filter(function (x) { return x.name === s; })[0];
-        if (empty && !state.q && !state.size && !state.price) out += grp ? soonGroup(s, grp.children) : soon(s);
+        if (empty && !state.q && !state.size && !state.price) parts.push(grp ? soonGroup(s, grp.children) : soon(s));
         return;
       }
       var lim = shown[s] || PAGE;
       var vis = items.slice(0, lim);
       var rest = items.length - vis.length;
       var moreBtn = rest > 0 ? '<button type="button" class="gmore-btn" data-more="' + esc(s) + '">عرض المزيد <b>+' + ar(Math.min(PAGE, rest)) + '</b> <span class="grest">(' + ar(vis.length) + ' من ' + ar(items.length) + ')</span></button>' : '';
-      out += '<section class="group" data-group="' + esc(s) + '"><div class="group-head"><h3>' + esc(s) + '</h3><span class="gcount">' + ar(items.length) + ' قطعة</span>' + (state.sec === 'الكل' ? '<a class="gmore" href="?sec=' + encodeURIComponent(s) + '#collection">شوفي القسم كله</a>' : '') + '</div>' +
-        '<div class="catalog">' + vis.map(cardHtml).join('') + '</div>' + moreBtn + '</section>';
+      parts.push('<section class="group" data-group="' + esc(s) + '"><div class="group-head"><h3>' + esc(s) + '</h3><span class="gcount">' + ar(items.length) + ' قطعة</span>' + (state.sec === 'الكل' ? '<a class="gmore" href="?sec=' + encodeURIComponent(s) + '#collection">شوفي القسم كله</a>' : '') + '</div>' +
+        '<div class="catalog">' + vis.map(cardHtml).join('') + '</div>' + moreBtn + '</section>');
     });
-    if (!out) out = '<p class="nores">مفيش حاجة بالفلتر ده. <button type="button" id="noRes">امسحي الفلاتر</button></p>';
-    body.innerHTML = out;
+    if (!parts.length) parts.push('<p class="nores">مفيش حاجة بالفلتر ده. <button type="button" id="noRes">امسحي الفلاتر</button></p>');
+    paint(parts);
     var cnt = document.getElementById('qCount');
     if (cnt) cnt.textContent = list.length === CAT.length ? (ar(CAT.length) + ' قطعة') : (ar(list.length) + ' نتيجة');
     var rst = document.getElementById('qReset');
