@@ -1520,6 +1520,346 @@ const catalog = [
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%AC%D8%A7%D9%85%D8%A7%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
+  "slug": "bt-3133",
+  "name": "بيجامة أفيما قطيفة — كريمي بنقشة كرز",
+  "category": "بيجامات",
+  "code": "BT-3133",
+  "description": "طقم قطعتين: قميص بأزرار وبنطلون بنقشة كرز. قطيفة ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٠٣ ج.م",
+  "photo": "img/bt-3133-1.jpg",
+  "photos": [
+   "img/bt-3133-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4214",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9+%D8%A3%D9%81%D9%8A%D9%85%D8%A7+%D9%82%D8%B7%D9%8A%D9%81%D8%A9+%E2%80%94+%D9%83%D8%B1%D9%8A%D9%85%D9%8A+%D8%A8%D9%86%D9%82%D8%B4%D8%A9+%D9%83%D8%B1%D8%B2.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3121",
+  "name": "بيجامة أفيما قطيفة — وردي وكريمي بنقشة كرز",
+  "category": "بيجامات",
+  "code": "BT-3121",
+  "description": "طقم قطعتين: بلوزة وردية وبنطلون بنقشة كرز. قطيفة ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٩٩ ج.م",
+  "photo": "img/bt-3121-1.jpg",
+  "photos": [
+   "img/bt-3121-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4215",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9+%D8%A3%D9%81%D9%8A%D9%85%D8%A7+%D9%82%D8%B7%D9%8A%D9%81%D8%A9+%E2%80%94+%D9%88%D8%B1%D8%AF%D9%8A+%D9%88%D9%83%D8%B1%D9%8A%D9%85%D9%8A+%D8%A8%D9%86%D9%82%D8%B4%D8%A9+%D9%83%D8%B1%D8%B2.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3134",
+  "name": "قميص نوم أفيما قطيفة — وردي فاتح",
+  "category": "بيجامات",
+  "code": "BT-3134",
+  "description": "قميص نوم طويل بأكمام منقوشة. قطيفة ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٠٣٩ ج.م",
+  "photo": "img/bt-3134-1.jpg",
+  "photos": [
+   "img/bt-3134-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4216",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D9%82%D9%85%D9%8A%D8%B5+%D9%86%D9%88%D9%85+%D8%A3%D9%81%D9%8A%D9%85%D8%A7+%D9%82%D8%B7%D9%8A%D9%81%D8%A9+%E2%80%94+%D9%88%D8%B1%D8%AF%D9%8A+%D9%81%D8%A7%D8%AA%D8%AD.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3120",
+  "name": "بيجامة أفيما قطيفة — بيج بنقشة كرز",
+  "category": "بيجامات",
+  "code": "BT-3120",
+  "description": "طقم قطعتين: بلوزة وبنطلون بنقشة كرز وخطوط. قطيفة ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٩٩ ج.م",
+  "photo": "img/bt-3120-1.jpg",
+  "photos": [
+   "img/bt-3120-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4217",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9+%D8%A3%D9%81%D9%8A%D9%85%D8%A7+%D9%82%D8%B7%D9%8A%D9%81%D8%A9+%E2%80%94+%D8%A8%D9%8A%D8%AC+%D8%A8%D9%86%D9%82%D8%B4%D8%A9+%D9%83%D8%B1%D8%B2.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3137",
+  "name": "قميص نوم أفيما قطيفة — كريمي بنقشة زهور",
+  "category": "بيجامات",
+  "code": "BT-3137",
+  "description": "قميص نوم طويل بأكمام طويلة ونقشة زهور صغيرة. قطيفة ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٥٩ ج.م",
+  "photo": "img/bt-3137-1.jpg",
+  "photos": [
+   "img/bt-3137-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4218",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D9%82%D9%85%D9%8A%D8%B5+%D9%86%D9%88%D9%85+%D8%A3%D9%81%D9%8A%D9%85%D8%A7+%D9%82%D8%B7%D9%8A%D9%81%D8%A9+%E2%80%94+%D9%83%D8%B1%D9%8A%D9%85%D9%8A+%D8%A8%D9%86%D9%82%D8%B4%D8%A9+%D8%B2%D9%87%D9%88%D8%B1.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3135",
+  "name": "بيجامة أفيما قطيفة — بيج بطبعة ناعمة",
+  "category": "بيجامات",
+  "code": "BT-3135",
+  "description": "طقم قطعتين: بلوزة وبنطلون بطبعة هادئة. قطيفة ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٩٩ ج.م",
+  "photo": "img/bt-3135-1.jpg",
+  "photos": [
+   "img/bt-3135-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4219",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9+%D8%A3%D9%81%D9%8A%D9%85%D8%A7+%D9%82%D8%B7%D9%8A%D9%81%D8%A9+%E2%80%94+%D8%A8%D9%8A%D8%AC+%D8%A8%D8%B7%D8%A8%D8%B9%D8%A9+%D9%86%D8%A7%D8%B9%D9%85%D8%A9.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3136",
+  "name": "بيجامة أفيما قطيفة — كريمي بطبعة زهور",
+  "category": "بيجامات",
+  "code": "BT-3136",
+  "description": "طقم قطعتين: بلوزة وبنطلون بنقشة زهور فاتحة. قطيفة ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٢٩٩ ج.م",
+  "photo": "img/bt-3136-1.jpg",
+  "photos": [
+   "img/bt-3136-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4220",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9+%D8%A3%D9%81%D9%8A%D9%85%D8%A7+%D9%82%D8%B7%D9%8A%D9%81%D8%A9+%E2%80%94+%D9%83%D8%B1%D9%8A%D9%85%D9%8A+%D8%A8%D8%B7%D8%A8%D8%B9%D8%A9+%D8%B2%D9%87%D9%88%D8%B1.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3118",
+  "name": "بيجامة أفيما قطيفة — وردي ليلكي",
+  "category": "بيجامات",
+  "code": "BT-3118",
+  "description": "طقم قطعتين: بلوزة وبنطلون بنقشة زهور. قطيفة ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٠٠ ج.م",
+  "photo": "img/bt-3118-1.jpg",
+  "photos": [
+   "img/bt-3118-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4222",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9+%D8%A3%D9%81%D9%8A%D9%85%D8%A7+%D9%82%D8%B7%D9%8A%D9%81%D8%A9+%E2%80%94+%D9%88%D8%B1%D8%AF%D9%8A+%D9%84%D9%8A%D9%84%D9%83%D9%8A.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3119",
+  "name": "بيجامة أفيما قطيفة — موف بطبعة",
+  "category": "بيجامات",
+  "code": "BT-3119",
+  "description": "طقم قطعتين: بلوزة وبنطلون بلمسة موف وطبعة. قطيفة ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤١٦ ج.م",
+  "photo": "img/bt-3119-1.jpg",
+  "photos": [
+   "img/bt-3119-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4223",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9+%D8%A3%D9%81%D9%8A%D9%85%D8%A7+%D9%82%D8%B7%D9%8A%D9%81%D8%A9+%E2%80%94+%D9%85%D9%88%D9%81+%D8%A8%D8%B7%D8%A8%D8%B9%D8%A9.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2157",
+  "name": "قميص نوم مادو هوم قطيفة — أسود بتفصيلة وردية",
+  "category": "بيجامات",
+  "code": "BT-2157",
+  "description": "قميص نوم طويل بتفصيلة وردية عند الصدر. قطيفة ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٩٠ ج.م",
+  "photo": "img/bt-2157-1.jpg",
+  "photos": [
+   "img/bt-2157-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4226",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D9%82%D9%85%D9%8A%D8%B5+%D9%86%D9%88%D9%85+%D9%85%D8%A7%D8%AF%D9%88+%D9%87%D9%88%D9%85+%D9%82%D8%B7%D9%8A%D9%81%D8%A9+%E2%80%94+%D8%A3%D8%B3%D9%88%D8%AF+%D8%A8%D8%AA%D9%81%D8%B5%D9%8A%D9%84%D8%A9+%D9%88%D8%B1%D8%AF%D9%8A%D8%A9.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-1101",
+  "name": "بيجامة ياما ميلتون — أبيض وأسود بطبعات",
+  "category": "بيجامات",
+  "code": "BT-1101",
+  "description": "طقم قطعتين: توب أبيض بطباعة وبنطلون بطبعة سوداء وبيضاء. ميلتون ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٠٠ ج.م",
+  "photo": "img/bt-1101-1.jpg",
+  "photos": [
+   "img/bt-1101-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4229",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9+%D9%8A%D8%A7%D9%85%D8%A7+%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86+%E2%80%94+%D8%A3%D8%A8%D9%8A%D8%B6+%D9%88%D8%A3%D8%B3%D9%88%D8%AF+%D8%A8%D8%B7%D8%A8%D8%B9%D8%A7%D8%AA.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-1102",
+  "name": "بيجامة ياما ميلتون — أبيض وبنطلون منقوش",
+  "category": "بيجامات",
+  "code": "BT-1102",
+  "description": "طقم قطعتين: توب أبيض بطباعة وبنطلون منقوش. ميلتون ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٢٠ ج.م",
+  "photo": "img/bt-1102-1.jpg",
+  "photos": [
+   "img/bt-1102-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4230",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9+%D9%8A%D8%A7%D9%85%D8%A7+%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86+%E2%80%94+%D8%A3%D8%A8%D9%8A%D8%B6+%D9%88%D8%A8%D9%86%D8%B7%D9%84%D9%88%D9%86+%D9%85%D9%86%D9%82%D9%88%D8%B4.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-1103",
+  "name": "بيجامة ياما ميلتون — أبيض وأسود",
+  "category": "بيجامات",
+  "code": "BT-1103",
+  "description": "طقم قطعتين: توب أبيض مطبوع وبنطلون بطبعة سوداء وبيضاء. ميلتون ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٥٩ ج.م",
+  "photo": "img/bt-1103-1.jpg",
+  "photos": [
+   "img/bt-1103-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4231",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9+%D9%8A%D8%A7%D9%85%D8%A7+%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86+%E2%80%94+%D8%A3%D8%A8%D9%8A%D8%B6+%D9%88%D8%A3%D8%B3%D9%88%D8%AF.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-1106",
+  "name": "بيجامة ياما ميلتون — رمادي فاتح بطبعات",
+  "category": "بيجامات",
+  "code": "BT-1106",
+  "description": "طقم قطعتين: توب رمادي فاتح وبنطلون منقوش. ميلتون ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٣٣ ج.م",
+  "photo": "img/bt-1106-1.jpg",
+  "photos": [
+   "img/bt-1106-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4232",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9+%D9%8A%D8%A7%D9%85%D8%A7+%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86+%E2%80%94+%D8%B1%D9%85%D8%A7%D8%AF%D9%8A+%D9%81%D8%A7%D8%AA%D8%AD+%D8%A8%D8%B7%D8%A8%D8%B9%D8%A7%D8%AA.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-1105",
+  "name": "بيجامة ياما ميلتون — أبيض وبنطلون منقوش",
+  "category": "بيجامات",
+  "code": "BT-1105",
+  "description": "طقم قطعتين: توب أبيض وبنطلون منقوش. ميلتون ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٠٠ ج.م",
+  "photo": "img/bt-1105-1.jpg",
+  "photos": [
+   "img/bt-1105-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4234",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9+%D9%8A%D8%A7%D9%85%D8%A7+%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86+%E2%80%94+%D8%A3%D8%A8%D9%8A%D8%B6+%D9%88%D8%A8%D9%86%D8%B7%D9%84%D9%88%D9%86+%D9%85%D9%86%D9%82%D9%88%D8%B4.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-1110",
+  "name": "بيجامة ياما ميلتون — رمادي وبنطلون منقوش",
+  "category": "بيجامات",
+  "code": "BT-1110",
+  "description": "طقم قطعتين: توب رمادي وبنطلون منقوش. ميلتون ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٣٣ ج.م",
+  "photo": "img/bt-1110-1.jpg",
+  "photos": [
+   "img/bt-1110-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4236",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9+%D9%8A%D8%A7%D9%85%D8%A7+%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86+%E2%80%94+%D8%B1%D9%85%D8%A7%D8%AF%D9%8A+%D9%88%D8%A8%D9%86%D8%B7%D9%84%D9%88%D9%86+%D9%85%D9%86%D9%82%D9%88%D8%B4.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-1108",
+  "name": "بيجامة ياما ميلتون — رمادي بطبعة",
+  "category": "بيجامات",
+  "code": "BT-1108",
+  "description": "طقم قطعتين: توب رمادي وبنطلون منقوش. ميلتون ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٥٩ ج.م",
+  "photo": "img/bt-1108-1.jpg",
+  "photos": [
+   "img/bt-1108-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4237",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9+%D9%8A%D8%A7%D9%85%D8%A7+%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86+%E2%80%94+%D8%B1%D9%85%D8%A7%D8%AF%D9%8A+%D8%A8%D8%B7%D8%A8%D8%B9%D8%A9.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
   "slug": "bt-3145",
   "name": "إسدال أفِيما قطيفة — أخضر زيتي",
   "category": "إسدالات",
@@ -5551,6 +5891,146 @@ const catalog = [
   ],
   "source": "https://vatrina-style-stories.lovable.app/product/ec21ca97-6825-4526-be27-6242ae5c2277",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%A3%20%D9%82%D8%B7%D8%B9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3138",
+  "name": "روب أفيما قطيفة — كريمي بنقشة زهور",
+  "category": "أرواب وأطقم",
+  "code": "BT-3138",
+  "description": "روب طويل بحزام ونقشة هادئة. قطيفة ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬١٤٣ ج.م",
+  "photo": "img/bt-3138-1.jpg",
+  "photos": [
+   "img/bt-3138-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4221",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%B1%D9%88%D8%A8+%D8%A3%D9%81%D9%8A%D9%85%D8%A7+%D9%82%D8%B7%D9%8A%D9%81%D8%A9+%E2%80%94+%D9%83%D8%B1%D9%8A%D9%85%D9%8A+%D8%A8%D9%86%D9%82%D8%B4%D8%A9+%D8%B2%D9%87%D9%88%D8%B1.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3117",
+  "name": "طقم أفيما قطيفة — موف فاتح",
+  "category": "أرواب وأطقم",
+  "code": "BT-3117",
+  "description": "طقم منزلي بلون موف فاتح. قطيفة ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "٢٬١٥٠ ج.م",
+  "photo": "img/bt-3117-1.jpg",
+  "photos": [
+   "img/bt-3117-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4224",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%B7%D9%82%D9%85+%D8%A3%D9%81%D9%8A%D9%85%D8%A7+%D9%82%D8%B7%D9%8A%D9%81%D8%A9+%E2%80%94+%D9%85%D9%88%D9%81+%D9%81%D8%A7%D8%AA%D8%AD.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2148",
+  "name": "طقم مادو هوم ميلتون — موف فاتح",
+  "category": "أرواب وأطقم",
+  "code": "BT-2148",
+  "description": "طقم منزلي موف فاتح مع رداء ظاهر بالصورة. ميلتون ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "٢٬٢٧٤ ج.م",
+  "photo": "img/bt-2148-1.jpg",
+  "photos": [
+   "img/bt-2148-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4225",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%B7%D9%82%D9%85+%D9%85%D8%A7%D8%AF%D9%88+%D9%87%D9%88%D9%85+%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86+%E2%80%94+%D9%85%D9%88%D9%81+%D9%81%D8%A7%D8%AA%D8%AD.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2145",
+  "name": "طقم مادو هوم قطيفة — أسود مع رداء",
+  "category": "أرواب وأطقم",
+  "code": "BT-2145",
+  "description": "طقم منزلي أسود يظهر معه رداء في الصورة. قطيفة ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "٢٬٤١٠ ج.م",
+  "photo": "img/bt-2145-1.jpg",
+  "photos": [
+   "img/bt-2145-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4227",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%B7%D9%82%D9%85+%D9%85%D8%A7%D8%AF%D9%88+%D9%87%D9%88%D9%85+%D9%82%D8%B7%D9%8A%D9%81%D8%A9+%E2%80%94+%D8%A3%D8%B3%D9%88%D8%AF+%D9%85%D8%B9+%D8%B1%D8%AF%D8%A7%D8%A1.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-2131",
+  "name": "روب مادو هوم قطيفة — أسود",
+  "category": "أرواب وأطقم",
+  "code": "BT-2131",
+  "description": "روب طويل أسود. قطيفة ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "٢٬٤١٠ ج.م",
+  "photo": "img/bt-2131-1.jpg",
+  "photos": [
+   "img/bt-2131-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4228",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%B1%D9%88%D8%A8+%D9%85%D8%A7%D8%AF%D9%88+%D9%87%D9%88%D9%85+%D9%82%D8%B7%D9%8A%D9%81%D8%A9+%E2%80%94+%D8%A3%D8%B3%D9%88%D8%AF.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-1104",
+  "name": "طقم ياما ميلتون — بلوزة منقوشة وبنطلون أبيض",
+  "category": "أرواب وأطقم",
+  "code": "BT-1104",
+  "description": "طقم قطعتين: بلوزة منقوشة وبنطلون أبيض. ميلتون ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٦٣٠ ج.م",
+  "photo": "img/bt-1104-1.jpg",
+  "photos": [
+   "img/bt-1104-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4233",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%B7%D9%82%D9%85+%D9%8A%D8%A7%D9%85%D8%A7+%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86+%E2%80%94+%D8%A8%D9%84%D9%88%D8%B2%D8%A9+%D9%85%D9%86%D9%82%D9%88%D8%B4%D8%A9+%D9%88%D8%A8%D9%86%D8%B7%D9%84%D9%88%D9%86+%D8%A3%D8%A8%D9%8A%D8%B6.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-1109",
+  "name": "طقم ياما ميلتون — توب منقوش وبنطلون رمادي",
+  "category": "أرواب وأطقم",
+  "code": "BT-1109",
+  "description": "طقم قطعتين: توب منقوش وبنطلون رمادي. ميلتون ناعمة، المقاسات M إلى XXL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٦٣٠ ج.م",
+  "photo": "img/bt-1109-1.jpg",
+  "photos": [
+   "img/bt-1109-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4235",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%B7%D9%82%D9%85+%D9%8A%D8%A7%D9%85%D8%A7+%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86+%E2%80%94+%D8%AA%D9%88%D8%A8+%D9%85%D9%86%D9%82%D9%88%D8%B4+%D9%88%D8%A8%D9%86%D8%B7%D9%84%D9%88%D9%86+%D8%B1%D9%85%D8%A7%D8%AF%D9%8A.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
   "slug": "rug-551",
