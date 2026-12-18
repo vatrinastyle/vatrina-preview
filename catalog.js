@@ -1881,26 +1881,6 @@ const catalog = [
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%87%D8%A7%D9%8A%D8%AF%D9%89%20%E2%80%94%20%D9%88%D8%B1%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
-  "slug": "bt-3145",
-  "name": "إسدال أفِيما قطيفة — أخضر زيتي",
-  "category": "إسدالات",
-  "code": "BT-3145",
-  "description": "قطعة واحدة طويلة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
-  "sizes": [
-   "M",
-   "L",
-   "XL",
-   "2XL"
-  ],
-  "price": "١٬٣٧٧ ج.م",
-  "photo": "img/bt-3145-1.jpg",
-  "photos": [
-   "img/bt-3145-1.jpg"
-  ],
-  "source": "https://t.me/elbeeteltorkky/4212",
-  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%AE%D8%B6%D8%B1%20%D8%B2%D9%8A%D8%AA%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
- },
- {
   "slug": "bt-2136",
   "name": "إسدال مادو هوم قطيفة — أسود",
   "category": "إسدالات",
@@ -1919,86 +1899,6 @@ const catalog = [
   ],
   "source": "https://t.me/elbeeteltorkky/4197",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D9%85%D8%A7%D8%AF%D9%88%20%D9%87%D9%88%D9%85%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%B3%D9%88%D8%AF.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
- },
- {
-  "slug": "bt-3151",
-  "name": "إسدال أفِيما قطيفة — أخضر فاتح",
-  "category": "إسدالات",
-  "code": "BT-3151",
-  "description": "قطعة واحدة طويلة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
-  "sizes": [
-   "M",
-   "L",
-   "XL",
-   "2XL"
-  ],
-  "price": "١٬٥٠٠ ج.م",
-  "photo": "img/bt-3151-1.jpg",
-  "photos": [
-   "img/bt-3151-1.jpg"
-  ],
-  "source": "https://t.me/elbeeteltorkky/4198",
-  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%AE%D8%B6%D8%B1%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
- },
- {
-  "slug": "bt-3109",
-  "name": "إسدال أفِيما قطيفة — نبيتي بطبعات",
-  "category": "إسدالات",
-  "code": "BT-3109",
-  "description": "قطعة واحدة طويلة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
-  "sizes": [
-   "M",
-   "L",
-   "XL",
-   "2XL"
-  ],
-  "price": "١٬٤٣٣ ج.م",
-  "photo": "img/bt-3109-1.jpg",
-  "photos": [
-   "img/bt-3109-1.jpg"
-  ],
-  "source": "https://t.me/elbeeteltorkky/4171",
-  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D8%A8%D8%B7%D8%A8%D8%B9%D8%A7%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
- },
- {
-  "slug": "bt-3146",
-  "name": "إسدال أفِيما قطيفة — روز",
-  "category": "إسدالات",
-  "code": "BT-3146",
-  "description": "قطعة واحدة طويلة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
-  "sizes": [
-   "M",
-   "L",
-   "XL",
-   "2XL"
-  ],
-  "price": "١٬٣٤٤ ج.م",
-  "photo": "img/bt-3146-1.jpg",
-  "photos": [
-   "img/bt-3146-1.jpg"
-  ],
-  "source": "https://t.me/elbeeteltorkky/4172",
-  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%B1%D9%88%D8%B2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
- },
- {
-  "slug": "bt-3147",
-  "name": "إسدال أفِيما قطيفة — أبيض منقّط",
-  "category": "إسدالات",
-  "code": "BT-3147",
-  "description": "قطعة واحدة طويلة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
-  "sizes": [
-   "M",
-   "L",
-   "XL",
-   "2XL"
-  ],
-  "price": "١٬٥٠٠ ج.م",
-  "photo": "img/bt-3147-1.jpg",
-  "photos": [
-   "img/bt-3147-1.jpg"
-  ],
-  "source": "https://t.me/elbeeteltorkky/4174",
-  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%A8%D9%8A%D8%B6%20%D9%85%D9%86%D9%82%D9%91%D8%B7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
   "slug": "bt-2134",
@@ -2747,6 +2647,106 @@ const catalog = [
   ],
   "source": "https://t.me/bymalak1/26089",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%91%D9%8A%20%D8%B2%D9%8A%D8%AA%D9%88%D9%86%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3145",
+  "name": "عباية أفِيما قطيفة — أخضر زيتي",
+  "category": "عبايات",
+  "code": "BT-3145",
+  "description": "قطعة واحدة طويلة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٧٧ ج.م",
+  "photo": "img/bt-3145-1.jpg",
+  "photos": [
+   "img/bt-3145-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4212",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%AE%D8%B6%D8%B1%20%D8%B2%D9%8A%D8%AA%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3151",
+  "name": "عباية أفِيما قطيفة — أخضر فاتح",
+  "category": "عبايات",
+  "code": "BT-3151",
+  "description": "قطعة واحدة طويلة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٠٠ ج.م",
+  "photo": "img/bt-3151-1.jpg",
+  "photos": [
+   "img/bt-3151-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4198",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%AE%D8%B6%D8%B1%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3109",
+  "name": "عباية أفِيما قطيفة — نبيتي بطبعات",
+  "category": "عبايات",
+  "code": "BT-3109",
+  "description": "قطعة واحدة طويلة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٤٣٣ ج.م",
+  "photo": "img/bt-3109-1.jpg",
+  "photos": [
+   "img/bt-3109-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4171",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D9%86%D8%A8%D9%8A%D8%AA%D9%8A%20%D8%A8%D8%B7%D8%A8%D8%B9%D8%A7%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3146",
+  "name": "عباية أفِيما قطيفة — روز",
+  "category": "عبايات",
+  "code": "BT-3146",
+  "description": "قطعة واحدة طويلة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٣٤٤ ج.م",
+  "photo": "img/bt-3146-1.jpg",
+  "photos": [
+   "img/bt-3146-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4172",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%B1%D9%88%D8%B2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "bt-3147",
+  "name": "عباية أفِيما قطيفة — أبيض منقّط",
+  "category": "عبايات",
+  "code": "BT-3147",
+  "description": "قطعة واحدة طويلة. قطيفة ناعمة، مقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "١٬٥٠٠ ج.م",
+  "photo": "img/bt-3147-1.jpg",
+  "photos": [
+   "img/bt-3147-1.jpg"
+  ],
+  "source": "https://t.me/elbeeteltorkky/4174",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A3%D8%A8%D9%8A%D8%B6%20%D9%85%D9%86%D9%82%D9%91%D8%B7.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
   "slug": "7ca27dd4",
