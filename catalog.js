@@ -2698,6 +2698,57 @@ const catalog = [
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B4%D8%A7%D9%84%20%D8%B4%D8%AA%D9%88%D9%8A%20%D9%83%D8%A7%D8%B1%D9%88%D9%87%D8%A7%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
+  "slug": "esdal-newmodel-skyblue",
+  "name": "إسدال موديل جديد — أزرق سماوي وبنّي",
+  "category": "إسدالات",
+  "code": "VTR-212",
+  "description": "موديل جديد: إسدال أزرق سماوي ببليسيه عند الوسط وحجاب من نفس القماش، وعباية بنّي في نفس الصورة.",
+  "sizes": [
+   "بيتأكد على واتساب"
+  ],
+  "price": "السعر على واتساب",
+  "photo": "img/esdal-newmodel-skyblue-1.jpg",
+  "photos": [
+   "img/esdal-newmodel-skyblue-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/26085",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%20%D8%AC%D8%AF%D9%8A%D8%AF%20%E2%80%94%20%D8%A3%D8%B2%D8%B1%D9%82%20%D8%B3%D9%85%D8%A7%D9%88%D9%8A%20%D9%88%D8%A8%D9%86%D9%91%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "esdal-newmodel-beige",
+  "name": "إسدال موديل جديد — بيج",
+  "category": "إسدالات",
+  "code": "VTR-213",
+  "description": "إسدال واسع بلون بيج، ببليسيه عند الوسط وأكمام واسعة، ومعاه حجاب من نفس القماش.",
+  "sizes": [
+   "بيتأكد على واتساب"
+  ],
+  "price": "السعر على واتساب",
+  "photo": "img/esdal-newmodel-beige-1.jpg",
+  "photos": [
+   "img/esdal-newmodel-beige-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/26086",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D9%85%D9%88%D8%AF%D9%8A%D9%84%20%D8%AC%D8%AF%D9%8A%D8%AF%20%E2%80%94%20%D8%A8%D9%8A%D8%AC.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "esdal-quilted-olive",
+  "name": "إسدال قطيفة — بنّي زيتوني",
+  "category": "إسدالات",
+  "code": "VTR-215",
+  "description": "إسدال قطيفة واسع بلون بنّي زيتوني، بحجاب مرفوع.",
+  "sizes": [
+   "بيتأكد على واتساب"
+  ],
+  "price": "السعر على واتساب",
+  "photo": "img/esdal-quilted-olive-1.jpg",
+  "photos": [
+   "img/esdal-quilted-olive-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/26089",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%91%D9%8A%20%D8%B2%D9%8A%D8%AA%D9%88%D9%86%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
   "slug": "7ca27dd4",
   "name": "عباية أفِيما قطيفة — اخضر",
   "category": "عبايات",
@@ -2756,6 +2807,57 @@ const catalog = [
   ],
   "source": "https://vatrina-style-stories.lovable.app/product/61110aac-13bf-40ac-b44e-1e3fa8cf729c",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D8%A3%D9%81%D9%90%D9%8A%D9%85%D8%A7%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%E2%80%94%20%D8%A7%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%85%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "abaya-lycra-fuchsia",
+  "name": "عباية قطن ليكرا — فوشيا بتطريز",
+  "category": "عبايات",
+  "code": "VTR-210",
+  "description": "عباية واسعة من قطن ليكرا، بتطريز ملوّن على الصدر. خامة خريف وشتاء.",
+  "sizes": [
+   "بيتأكد على واتساب"
+  ],
+  "price": "السعر على واتساب",
+  "photo": "img/abaya-lycra-fuchsia-1.jpg",
+  "photos": [
+   "img/abaya-lycra-fuchsia-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/26083",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D9%82%D8%B7%D9%86%20%D9%84%D9%8A%D9%83%D8%B1%D8%A7%20%E2%80%94%20%D9%81%D9%88%D8%B4%D9%8A%D8%A7%20%D8%A8%D8%AA%D8%B7%D8%B1%D9%8A%D8%B2.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "abaya-lycra-brown",
+  "name": "عباية قطن ليكرا — بنّي",
+  "category": "عبايات",
+  "code": "VTR-211",
+  "description": "عباية واسعة من قطن ليكرا بلون بنّي، بأكمام طويلة وحجاب من نفس القماش.",
+  "sizes": [
+   "بيتأكد على واتساب"
+  ],
+  "price": "السعر على واتساب",
+  "photo": "img/abaya-lycra-brown-1.jpg",
+  "photos": [
+   "img/abaya-lycra-brown-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/26084",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%D9%82%D8%B7%D9%86%20%D9%84%D9%8A%D9%83%D8%B1%D8%A7%20%E2%80%94%20%D8%A8%D9%86%D9%91%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "abaya-violet-floral",
+  "name": "عباية — بنفسجي بنقشة زهور",
+  "category": "عبايات",
+  "code": "VTR-219",
+  "description": "عباية واسعة بلون بنفسجي بنقشة زهور وقلوب، ومعاها حجاب من نفس القماش.",
+  "sizes": [
+   "بيتأكد على واتساب"
+  ],
+  "price": "السعر على واتساب",
+  "photo": "img/abaya-violet-floral-1.jpg",
+  "photos": [
+   "img/abaya-violet-floral-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/26105",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%A8%D8%A7%D9%8A%D8%A9%20%E2%80%94%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A%20%D8%A8%D9%86%D9%82%D8%B4%D8%A9%20%D8%B2%D9%87%D9%88%D8%B1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
   "slug": "prayer-royal-black",
@@ -4413,6 +4515,70 @@ const catalog = [
   ],
   "source": "https://t.me/bymalak1/25915",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A3%D8%B7%D9%81%D8%A7%D9%84%20%E2%80%94%20%D9%88%D8%B1%D8%AF%D9%8A%20%28%D9%85%D9%82%D8%A7%D8%B3%20%D9%A2%29.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-set-turquoise-light",
+  "name": "طقم صلاة — تركواز فاتح",
+  "category": "أطقم صلاة",
+  "code": "VTR-214",
+  "description": "طقم صلاة بلون تركواز فاتح: إسدال طويل بحجاب مرفوع من نفس القماش.",
+  "sizes": [
+   "بيتأكد على واتساب"
+  ],
+  "price": "السعر على واتساب",
+  "photo": "img/prayer-set-turquoise-light-1.jpg",
+  "photos": [
+   "img/prayer-set-turquoise-light-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/26087",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%E2%80%94%20%D8%AA%D8%B1%D9%83%D9%88%D8%A7%D8%B2%20%D9%81%D8%A7%D8%AA%D8%AD.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-satin-gold-violet",
+  "name": "طقم صلاة ستان أرماني — ذهبي بورود بنفسجي",
+  "category": "أطقم صلاة",
+  "code": "VTR-216",
+  "description": "طقم صلاة ستان أرماني بلون ذهبي بنقشة ورد بنفسجي، ومعاه حجاب من نفس القماش.",
+  "sizes": [
+   "بيتأكد على واتساب"
+  ],
+  "price": "السعر على واتساب",
+  "photo": "img/prayer-satin-gold-violet-1.jpg",
+  "photos": [
+   "img/prayer-satin-gold-violet-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/26099",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%B3%D8%AA%D8%A7%D9%86%20%D8%A3%D8%B1%D9%85%D8%A7%D9%86%D9%8A%20%E2%80%94%20%D8%B0%D9%87%D8%A8%D9%8A%20%D8%A8%D9%88%D8%B1%D9%88%D8%AF%20%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-rug-autumn",
+  "name": "سجادة صلاة — نقشة خريفية",
+  "category": "أطقم صلاة",
+  "code": "VTR-217",
+  "description": "سجادة صلاة بنقشة خريفية بألوان الكحلي والذهبي والأحمر، بإطار مطرّز وشراشيب.",
+  "sizes": [],
+  "price": "السعر على واتساب",
+  "photo": "img/prayer-rug-autumn-1.jpg",
+  "photos": [
+   "img/prayer-rug-autumn-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/26101",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D8%AC%D8%A7%D8%AF%D8%A9%20%D8%B5%D9%84%D8%A7%D8%A9%20%E2%80%94%20%D9%86%D9%82%D8%B4%D8%A9%20%D8%AE%D8%B1%D9%8A%D9%81%D9%8A%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "prayer-rug-floral",
+  "name": "سجادة صلاة — زهور ملوّنة",
+  "category": "أطقم صلاة",
+  "code": "VTR-218",
+  "description": "سجادة صلاة بنقشة زهور ملوّنة على أرضية بيضاء، بإطار مخطّط وشراشيب.",
+  "sizes": [],
+  "price": "السعر على واتساب",
+  "photo": "img/prayer-rug-floral-1.jpg",
+  "photos": [
+   "img/prayer-rug-floral-1.jpg"
+  ],
+  "source": "https://t.me/bymalak1/26102",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D8%AC%D8%A7%D8%AF%D8%A9%20%D8%B5%D9%84%D8%A7%D8%A9%20%E2%80%94%20%D8%B2%D9%87%D9%88%D8%B1%20%D9%85%D9%84%D9%88%D9%91%D9%86%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
   "slug": "bt-2128",
@@ -12969,5 +13135,20 @@ const catalog = [
   ],
   "source": "",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%AD%D8%A7%D8%A6%D8%B7%20%D9%85%D9%83%D8%B1%D9%85%D9%8A%D8%A9%20%D9%87%D9%84%D8%A7%D9%84%20%D9%88%D9%86%D8%AC%D9%88%D9%85%20%D9%88%D9%88%D8%B1%D9%82%20%D8%A8%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "macrame-ramadan-crescent",
+  "name": "طقم رمضان مكرمية — هلال حائط ولمبتين معلّقة",
+  "category": "مكرمية",
+  "code": "VTR-220",
+  "description": "ديكور حائط رمضاني من المكرمية: هلال كبير في النص بشراشيب على شكل ورق، وعلى الجانبين لمبتين معلّقة بإضاءة دافئة. مناسب لركن الصلاة أو السفرة.",
+  "sizes": [],
+  "price": "السعر على واتساب",
+  "photo": "img/macrame-ramadan-crescent-1.jpg",
+  "photos": [
+   "img/macrame-ramadan-crescent-1.jpg"
+  ],
+  "source": "",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%20%D9%85%D9%83%D8%B1%D9%85%D9%8A%D8%A9%20%E2%80%94%20%D9%87%D9%84%D8%A7%D9%84%20%D8%AD%D8%A7%D8%A6%D8%B7%20%D9%88%D9%84%D9%85%D8%A8%D8%AA%D9%8A%D9%86%20%D9%85%D8%B9%D9%84%D9%91%D9%82%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  }
 ];
