@@ -1860,6 +1860,26 @@ const catalog = [
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9+%D9%8A%D8%A7%D9%85%D8%A7+%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86+%E2%80%94+%D8%B1%D9%85%D8%A7%D8%AF%D9%8A+%D8%A8%D8%B7%D8%A8%D8%B9%D8%A9.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
+  "slug": "torky-1072",
+  "name": "بيجامة قطيفة هايدى — وردي",
+  "category": "بيجامات",
+  "code": "1072",
+  "description": "قطعتين: قميص وبنطلون. قطيفة هايدى، ومقاسات من M إلى 2XL.",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "price": "السعر على واتساب",
+  "photo": "img/torky-1072-1.jpg",
+  "photos": [
+   "img/torky-1072-1.jpg"
+  ],
+  "source": "https://t.me/torkygomla2/6865",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A9%20%D9%82%D8%B7%D9%8A%D9%81%D8%A9%20%D9%87%D8%A7%D9%8A%D8%AF%D9%89%20%E2%80%94%20%D9%88%D8%B1%D8%AF%D9%8A.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
   "slug": "bt-3145",
   "name": "إسدال أفِيما قطيفة — أخضر زيتي",
   "category": "إسدالات",
@@ -2656,6 +2676,25 @@ const catalog = [
   ],
   "source": "https://vatrina-style-stories.lovable.app/product/aa1ad54d-53fb-46e5-9e16-515ce759bcaf",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A5%D8%B3%D8%AF%D8%A7%D9%84%20%D8%B3%D8%AA%D8%A7%D9%86%20%E2%80%94%20%D8%A7%D8%A8%D9%8A%D8%B6%20%D8%A7%D9%88%D9%81%20%D9%88%D8%A7%D9%8A%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "shal-karohat",
+  "name": "شال شتوي كاروهات",
+  "category": "إسدالات",
+  "code": "VTR-209",
+  "description": "شال شتوي بنقشة كاروهات أبيض وأسود، بيتلف على الرقبة والكتف، وطرفه مدرّج.",
+  "sizes": [
+   "بيتأكد على واتساب"
+  ],
+  "price": "السعر على واتساب",
+  "photo": "img/shal-karohat-1.jpg",
+  "photos": [
+   "img/shal-karohat-1.jpg",
+   "img/shal-karohat-2.jpg",
+   "img/shal-karohat-3.jpg"
+  ],
+  "source": "https://t.me/bymalak1/26091",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B4%D8%A7%D9%84%20%D8%B4%D8%AA%D9%88%D9%8A%20%D9%83%D8%A7%D8%B1%D9%88%D9%87%D8%A7%D8%AA.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
   "slug": "7ca27dd4",
