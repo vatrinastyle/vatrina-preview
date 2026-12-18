@@ -340,7 +340,7 @@
     if (!parts.length) parts.push('<p class="nores">مفيش حاجة بالفلتر ده. <button type="button" id="noRes">امسحي الفلاتر</button></p>');
     paint(parts);
     var cnt = document.getElementById('qCount');
-    if (cnt) cnt.textContent = list.length === CAT.length ? (ar(CAT.length) + ' قطعة') : (ar(list.length) + ' نتيجة');
+    if (cnt) cnt.textContent = (state.q || state.size || state.price) ? (ar(list.length) + ' نتيجة') : '';
     var rst = document.getElementById('qReset');
     if (rst) rst.hidden = !(state.q || state.size || state.price || state.sec !== 'الكل');
     var nr = document.getElementById('noRes');
