@@ -6033,6 +6033,66 @@ const catalog = [
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%B7%D9%82%D9%85+%D9%8A%D8%A7%D9%85%D8%A7+%D9%85%D9%8A%D9%84%D8%AA%D9%88%D9%86+%E2%80%94+%D8%AA%D9%88%D8%A8+%D9%85%D9%86%D9%82%D9%88%D8%B4+%D9%88%D8%A8%D9%86%D8%B7%D9%84%D9%88%D9%86+%D8%B1%D9%85%D8%A7%D8%AF%D9%8A.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  },
  {
+  "slug": "wood-lanterns-5",
+  "name": "خمس فوانيس خشب معلقة بحبل وإضاءة",
+  "category": "فاترينا هوم",
+  "code": "VTR-202",
+  "description": "خمس فوانيس خشبية معلّقة على حبل بإضاءة صغيرة، وتحت كل واحد شراشيب، واتنين منهم بكتابة عربية.",
+  "sizes": [],
+  "price": "السعر على واتساب",
+  "photo": "img/wood-lanterns-5-1.jpg",
+  "photos": [
+   "img/wood-lanterns-5-1.jpg"
+  ],
+  "source": "",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%AE%D9%85%D8%B3%20%D9%81%D9%88%D8%A7%D9%86%D9%8A%D8%B3%20%D8%AE%D8%B4%D8%A8%20%D9%85%D8%B9%D9%84%D9%82%D8%A9%20%D8%A8%D8%AD%D8%A8%D9%84%20%D9%88%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "wood-arches-5",
+  "name": "خمس براويز خشب بحواف مكرمية وإضاءة",
+  "category": "فاترينا هوم",
+  "code": "VTR-203",
+  "description": "خمس براويز خشبية بشكل أقواس معلّقة على حبل بإضاءة، وتحت كل واحد شراشيب مكرمية، والوسط بكتابة عربية.",
+  "sizes": [],
+  "price": "السعر على واتساب",
+  "photo": "img/wood-arches-5-1.jpg",
+  "photos": [
+   "img/wood-arches-5-1.jpg"
+  ],
+  "source": "",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%AE%D9%85%D8%B3%20%D8%A8%D8%B1%D8%A7%D9%88%D9%8A%D8%B2%20%D8%AE%D8%B4%D8%A8%20%D8%A8%D8%AD%D9%88%D8%A7%D9%81%20%D9%85%D9%83%D8%B1%D9%85%D9%8A%D8%A9%20%D9%88%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "wood-geometric-5",
+  "name": "خمس براويز خشب أشكال هندسية ودعاء",
+  "category": "فاترينا هوم",
+  "code": "VTR-204",
+  "description": "خمس براويز خشبية معلّقة على حبل بإضاءة: اتنين بشكل نجمة هندسية، واتنين بشكل قوس بشبكة، والوسط بكتابة دعاء، وتحت كل واحد شراشيب.",
+  "sizes": [],
+  "price": "السعر على واتساب",
+  "photo": "img/wood-geometric-5-1.jpg",
+  "photos": [
+   "img/wood-geometric-5-1.jpg"
+  ],
+  "source": "",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%AE%D9%85%D8%B3%20%D8%A8%D8%B1%D8%A7%D9%88%D9%8A%D8%B2%20%D8%AE%D8%B4%D8%A8%20%D8%A3%D8%B4%D9%83%D8%A7%D9%84%20%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9%20%D9%88%D8%AF%D8%B9%D8%A7%D8%A1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "sofa-cover-tassels",
+  "name": "غطاء كنبة بحواف شراشيب",
+  "category": "فاترينا هوم",
+  "code": "VTR-205",
+  "description": "غطاء كنبة بحواف شراشيب على الأطراف، ومتوفر بأكتر من لون: بني، بيج، ورمادي.",
+  "sizes": [],
+  "price": "السعر على واتساب",
+  "photo": "img/sofa-cover-tassels-1.jpg",
+  "photos": [
+   "img/sofa-cover-tassels-1.jpg"
+  ],
+  "source": "",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%BA%D8%B7%D8%A7%D8%A1%20%D9%83%D9%86%D8%A8%D8%A9%20%D8%A8%D8%AD%D9%88%D8%A7%D9%81%20%D8%B4%D8%B1%D8%A7%D8%B4%D9%8A%D8%A8.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
   "slug": "rug-551",
   "name": "بديل سجاد ٥٥١ — نقشة شرقية كحلي وبيج",
   "category": "بديل سجاد",
@@ -12809,5 +12869,65 @@ const catalog = [
   ],
   "source": "https://paristextile-official.com/products/2001",
   "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D8%AC%D8%A7%D8%AF%20%D8%A3%D8%B7%D9%81%D8%A7%D9%84%20%D9%A2%D9%A0%D9%A0%D9%A1.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "macrame-shelf-quran",
+  "name": "رف حائط مكرمية بحامل مصحف وهلال",
+  "category": "مكرمية",
+  "code": "VTR-201",
+  "description": "رف خشب معلّق بحبال مكرمية، وفوقه هلال مكرمية وحامل مصحف خشبي، وتحته سكة لتعليق قطعة قماش.",
+  "sizes": [],
+  "price": "السعر على واتساب",
+  "photo": "img/macrame-shelf-quran-1.jpg",
+  "photos": [
+   "img/macrame-shelf-quran-1.jpg"
+  ],
+  "source": "",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B1%D9%81%20%D8%AD%D8%A7%D8%A6%D8%B7%20%D9%85%D9%83%D8%B1%D9%85%D9%8A%D8%A9%20%D8%A8%D8%AD%D8%A7%D9%85%D9%84%20%D9%85%D8%B5%D8%AD%D9%81%20%D9%88%D9%87%D9%84%D8%A7%D9%84.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "macrame-crescent-star",
+  "name": "هلال ونجمة مكرمية بإضاءة",
+  "category": "مكرمية",
+  "code": "VTR-206",
+  "description": "هلال ونجمة من المكرمية بإضاءة صغيرة، وكل واحد معلّق بشراشيب ملوّنة: وردي وأخضر وأصفر.",
+  "sizes": [],
+  "price": "السعر على واتساب",
+  "photo": "img/macrame-crescent-star-1.jpg",
+  "photos": [
+   "img/macrame-crescent-star-1.jpg"
+  ],
+  "source": "",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%87%D9%84%D8%A7%D9%84%20%D9%88%D9%86%D8%AC%D9%85%D8%A9%20%D9%85%D9%83%D8%B1%D9%85%D9%8A%D8%A9%20%D8%A8%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "macrame-wall-curtain",
+  "name": "ستارة حائط مكرمية بأهلة ونجوم وإضاءة",
+  "category": "مكرمية",
+  "code": "VTR-207",
+  "description": "ستارة حائط مكرمية بحبال طويلة، وعليها أهلة ونجوم مكرمية وإضاءة صغيرة.",
+  "sizes": [],
+  "price": "السعر على واتساب",
+  "photo": "img/macrame-wall-curtain-1.jpg",
+  "photos": [
+   "img/macrame-wall-curtain-1.jpg"
+  ],
+  "source": "",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B3%D8%AA%D8%A7%D8%B1%D8%A9%20%D8%AD%D8%A7%D8%A6%D8%B7%20%D9%85%D9%83%D8%B1%D9%85%D9%8A%D8%A9%20%D8%A8%D8%A3%D9%87%D9%84%D8%A9%20%D9%88%D9%86%D8%AC%D9%88%D9%85%20%D9%88%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+ },
+ {
+  "slug": "macrame-wall-set",
+  "name": "طقم حائط مكرمية هلال ونجوم وورق بإضاءة",
+  "category": "مكرمية",
+  "code": "VTR-208",
+  "description": "طقم حائط من المكرمية: هلال كبير في الوسط، وأربع نجوم، وشكلين فانوس، بإضاءة صغيرة وشراشيب بشكل ورق أخضر.",
+  "sizes": [],
+  "price": "السعر على واتساب",
+  "photo": "img/macrame-wall-set-1.jpg",
+  "photos": [
+   "img/macrame-wall-set-1.jpg"
+  ],
+  "source": "",
+  "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B7%D9%82%D9%85%20%D8%AD%D8%A7%D8%A6%D8%B7%20%D9%85%D9%83%D8%B1%D9%85%D9%8A%D8%A9%20%D9%87%D9%84%D8%A7%D9%84%20%D9%88%D9%86%D8%AC%D9%88%D9%85%20%D9%88%D9%88%D8%B1%D9%82%20%D8%A8%D8%A5%D8%B6%D8%A7%D8%A1%D8%A9.%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
  }
 ];
