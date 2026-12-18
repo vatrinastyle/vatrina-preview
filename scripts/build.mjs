@@ -73,7 +73,9 @@ const SITE_URL = 'https://vatrinastyle.github.io/vatrina-preview/';
 const rawShell = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
 // cache-busting: stamp every local js/css with a version derived from the content
 const VER = createHash('sha1').update(rawShell.replace(/\?v=[a-f0-9]+/g, ''))
-  .update(JSON.stringify(doc.products)).digest('hex').slice(0, 8);
+  .update(JSON.stringify(doc.products))
+  .update(readFileSync(new URL('../style.css', import.meta.url)))
+  .update(readFileSync(new URL('../v4.js', import.meta.url))).digest('hex').slice(0, 8);
 const stamp = h => h.replace(/(src|href)="(?!https?:)([^"?]+\.(?:js|css))(\?v=[^"]*)?"/g, (m, a, b) => a + '="' + b + '?v=' + VER + '"');
 const shell = stamp(rawShell);
 if (shell !== rawShell) writeFileSync(new URL('../index.html', import.meta.url), shell);

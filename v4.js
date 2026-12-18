@@ -105,7 +105,7 @@
       return ar(out) + ' ج.م';
     };
     var raw = function (cm) { return Array.isArray(cm) ? cm[0] : cm; };
-    var szLabel = function (cm) { var q = String(raw(cm)).split('x'); return ar(q[0]) + '×' + ar(q[1] || ''); };
+    var szLabel = function (cm) { var q = String(raw(cm)).split('x'); return ar(q[0]) + 'x' + ar(q[1] || ''); };
     var szPrice = function (cm) { return Array.isArray(cm) && typeof cm[1] === 'number' ? cm[1] : null; };
 
     var priceEl = copy.querySelector('.detail-price');
