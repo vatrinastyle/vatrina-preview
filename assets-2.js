@@ -1,0 +1,1 @@
+Object.assign(A,{"p1": "img/a/p1.webp", "p11": "img/a/p11.webp", "p16": "img/a/p16.webp", "p23": "img/a/p23.webp", "p28": "img/a/p28.webp", "p35": "img/a/p35.webp", "p42": "img/a/p42.webp", "p49": "img/a/p49.webp"});

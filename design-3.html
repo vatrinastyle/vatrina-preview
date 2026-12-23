@@ -1,0 +1,182 @@
+<!doctype html><html lang="ar-EG" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>ڤاترينا | كل اللي تحتاجيه لبيتك</title><style>@font-face{font-family:Almarai;src:url(https://fonts.gstatic.com/s/almarai/v19/tsstApxBaigK_hnnQ1iFo0C3.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Almarai;src:url(https://fonts.gstatic.com/s/almarai/v19/tssoApxBaigK_hnnS-agtnqWo572.woff2) format('woff2');font-weight:700 900;font-display:swap}
+:root{--bg:#faf8f4;--ink:#12100f;--muted:#6b625d;--accent:#571029;--line:#e3ddd4;--pad:1.15rem}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Almarai,Arial,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit;background:none;border:0;padding:0;color:inherit;cursor:pointer}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.shell{width:min(100% - 2*var(--pad),1280px);margin-inline:auto}
+.preview{background:var(--accent);color:#fff;text-align:center;font-size:.72rem;letter-spacing:.02em;padding:.42rem .8rem}
+.bar{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.75rem;padding:.72rem var(--pad);border-block-end:1px solid var(--line);position:sticky;top:0;background:rgba(250,248,244,.94);backdrop-filter:blur(8px);z-index:6}
+.mark{display:inline-flex;flex-direction:column;align-items:center;line-height:.9;font-weight:700;font-size:1.35rem;letter-spacing:-.01em;justify-self:start}
+.mark small{font-size:.42rem;letter-spacing:.28em;margin-block-start:.34rem;margin-inline-start:-.16em;color:var(--muted)}
+.bar-nav{display:none}
+.bar-contact{font-size:.78rem;font-weight:700;color:var(--accent);min-height:44px;display:inline-flex;align-items:center}
+.masthead{position:relative;height:min(88svh,700px);min-height:430px;overflow:hidden;background:#241a1a}
+.masthead img{position:absolute;inset:0;object-position:50% 42%}
+.masthead::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(12,9,10,.82) 8%,rgba(12,9,10,.28) 46%,rgba(12,9,10,.05) 78%)}
+.masthead-copy{position:absolute;inset-inline:0;inset-block-end:0;z-index:2;padding:1.5rem var(--pad) 1.85rem;color:#fff;max-width:34rem}
+.eyebrow{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.masthead .eyebrow{color:#f2c9d3;letter-spacing:.2em}
+.masthead h1{font-size:clamp(2.5rem,11vw,5.4rem);line-height:1;letter-spacing:-.035em;margin-block:.5rem .6rem;font-weight:700}
+.masthead-copy>p:nth-of-type(2){font-size:.95rem;color:#eee3e2;max-width:22rem;margin-block-end:1.15rem}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.6rem 1.5rem;background:var(--accent);color:#fff;font-size:.92rem;font-weight:700;letter-spacing:.01em}
+.cta:hover{background:#3d0a1c}
+.collection{padding-block:1.9rem 2.4rem}
+.head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;border-block-end:1px solid var(--line);padding-block-end:.6rem}
+.head h2,.related h2,.how h2{font-size:clamp(1.4rem,5.4vw,2.1rem);letter-spacing:-.02em}
+.head p{font-size:.78rem;color:var(--muted)}
+.circles{display:flex;gap:.9rem;overflow-x:auto;padding-block:1.15rem .4rem;scrollbar-width:none}
+.circles::-webkit-scrollbar{display:none}
+.circles button{display:grid;justify-items:center;gap:.45rem;flex:0 0 auto;font-size:.78rem;font-weight:700;color:var(--muted)}
+.ring{width:70px;height:70px;border-radius:50%;overflow:hidden;border:1px solid var(--line);background:#efe9e1;display:block}
+.circles button[aria-pressed=true] .ring{border:2px solid var(--accent)}
+.circles button[aria-pressed=true] .ring-label{color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem .6rem;margin-block-start:1.15rem}
+.tile[hidden]{display:none}
+.tile-media{aspect-ratio:3/4;overflow:hidden;background:#f0eae2}
+.tile-media img{transition:transform .35s ease}
+.tile a:hover img{transform:scale(1.035)}
+.tile-meta{padding-block:.5rem .1rem;display:grid;gap:.1rem}
+.tile h3{font-size:.82rem;font-weight:400;line-height:1.35;color:#2a2523}
+.tile-meta bdi{direction:rtl;unicode-bidi:isolate;font-size:.86rem;font-weight:700;color:var(--accent)}
+.how{background:#f2ece4;padding-block:2rem 2.2rem;margin-block-start:.6rem}
+.how ol{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.85rem}
+.how li{border-block-start:1px solid #ddd2c6;padding-block-start:.6rem}
+.how li span{font-size:.72rem;font-weight:700;color:var(--accent);margin-inline-end:.5rem}
+.how li strong{font-size:.95rem}
+.how li p{font-size:.85rem;color:var(--muted);margin-block-start:.15rem}
+.foot{border-block-start:1px solid var(--line);margin-block-start:.4rem}
+.foot-in{padding-block:1.3rem 1.8rem;display:flex;flex-wrap:wrap;gap:.7rem;justify-content:space-between;align-items:center}
+.foot p{font-size:.78rem;color:var(--muted);max-width:22rem}
+.stage{background:#f1ebe3}
+.stage img{width:100%;height:auto;object-fit:contain}
+.pdp{padding-block:1.2rem 1.6rem}
+.crumb{font-size:.76rem;color:var(--muted);display:flex;gap:.4rem;margin-block-end:.55rem}
+.crumb a{min-height:28px;display:inline-flex;align-items:center}
+.pdp h1{font-size:clamp(1.75rem,7.4vw,2.9rem);line-height:1.12;letter-spacing:-.03em}
+.pdp-price{display:block;direction:rtl;unicode-bidi:isolate;font-size:1.15rem;font-weight:700;color:var(--accent);margin-block:.35rem .6rem}
+.desc{font-size:.92rem;color:var(--muted)}
+.specs{margin-block:1rem 0;border-block-start:1px solid var(--line)}
+.specs div{display:flex;justify-content:space-between;gap:1rem;padding-block:.55rem;border-block-end:1px solid var(--line);font-size:.85rem}
+.specs dt{color:var(--muted)}
+.specs dd{font-weight:700}
+.note{font-size:.8rem;color:var(--muted);margin-block:.7rem 0}
+.buy{position:fixed;inset-inline:0;inset-block-end:0;z-index:5;padding:.5rem var(--pad) max(.5rem,env(safe-area-inset-bottom));background:var(--bg);border-block-start:1px solid var(--line)}
+.buy .cta{width:100%}
+.fine{font-size:.72rem;color:var(--muted);text-align:center;margin-block-start:.3rem}
+body:has(.pdp){padding-block-end:5.2rem}
+.related{padding-block:1.3rem 2rem;border-block-start:1px solid var(--line)}
+.related .grid{margin-block-start:.9rem}
+@media(min-width:700px){
+ .bar{grid-template-columns:1fr auto 1fr;padding:.9rem 2rem}
+ .bar-nav{display:flex;justify-content:center;gap:2.2rem;font-size:.86rem;font-weight:700}
+ .bar-contact{justify-self:end;font-size:.82rem}
+ .masthead{height:min(62vh,540px)}
+ .masthead-copy{padding:2rem 2rem 2.6rem;max-width:36rem}
+ .shell{width:min(100% - 4rem,1280px)}
+ .collection{padding-block:2.4rem 3rem}
+ .ring{width:92px;height:92px}
+ .circles{gap:1.5rem;padding-block:1.4rem .8rem}
+ .circles button{font-size:.84rem}
+ .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:1.6rem 1rem}
+ .tile h3{font-size:.86rem}
+ .how{padding-block:2.8rem 3rem}
+ .how ol{grid-template-columns:repeat(3,1fr);gap:2.2rem}
+ .foot-in{padding-block:1.6rem 2rem}
+ .stage img{max-width:820px;margin-inline:auto}
+ .pdp{max-width:46rem;padding-block:1.8rem 2.2rem}
+ .pdp h1{font-size:clamp(2.1rem,4vw,3.1rem)}
+ .buy{position:static;padding:0;border:0;background:none;margin-block-start:1.2rem;display:flex;align-items:center;gap:1.2rem}
+ .buy .cta{width:auto;min-width:16rem}
+ .fine{margin:0;text-align:start}
+ body:has(.pdp){padding-block-end:0}
+}
+</style></head><body><div class="preview">معاينة خاصة · الأسعار والتوفّر للتأكيد قبل الإطلاق</div><header class="bar"><a class="mark" href="./"><span>ڤاترينا</span><small>VATRINA</small></a><nav class="bar-nav"><a href="./#collection">التشكيلة</a><a href="./#how">طريقة الطلب</a></nav><a class="bar-contact" href="https://wa.me/201022648899" target="_blank" rel="noopener">واتساب</a></header><main id="content"></main><footer class="foot"><div class="shell foot-in"><a class="mark" href="./"><span>ڤاترينا</span><small>VATRINA</small></a><p>معاينة تصميم خاصة. الأسعار من الكتالوج السابق وتخضع للتأكيد قبل الإطلاق.</p></div></footer><script>const catalog = [
+  {
+    "slug": "turkish-velvet",
+    "name": "بجاما تركي قطيفة",
+    "category": "بيجامات",
+    "code": "2020",
+    "description": "قطيفة بوبرة داخلية.",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "price": "١٬٢٥٠ ج.م",
+    "photo": "https://vatrina-style-stories.lovable.app/api/public/images/fad8bed4-c50d-44a2-9795-269c4ae31131.jpg",
+    "source": "https://vatrina-style-stories.lovable.app/product/912b63c9-026d-4afd-8400-09c68b34c7b2",
+    "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A7%D9%84%D8%A8%D8%AC%D8%A7%D9%85%D8%A7+%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A+%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D9%81%D8%A9.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+  },
+  {
+    "slug": "satin-isdal",
+    "name": "إسدال ستان أرماني",
+    "category": "إسدالات",
+    "code": "",
+    "description": "إسدال فقط. سكاي بلو ميكس لافندر.",
+    "sizes": [
+      "مقاس موحّد"
+    ],
+    "price": "٨٠٠ ج.م",
+    "photo": "https://vatrina-style-stories.lovable.app/api/public/images/25c65f0f-2120-4b5c-ac15-781f110b81dc.jpg",
+    "source": "https://vatrina-style-stories.lovable.app/product/6ac98a47-6587-4e62-81ce-b43f47a6c724",
+    "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A7%D9%84%D8%A5%D8%B3%D8%AF%D8%A7%D9%84+%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D9%86%D8%8C+%D8%B3%D9%83%D8%A7%D9%8A+%D8%A8%D9%84%D9%88+%D9%85%D9%8A%D9%83%D8%B3+%D9%84%D8%A7%D9%81%D9%86%D8%AF%D8%B1.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+  },
+  {
+    "slug": "afima-pajama",
+    "name": "بجاما Afima",
+    "category": "بيجامات",
+    "code": "3104",
+    "description": "",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "price": "١٬٣٥٠ ج.م",
+    "photo": "https://vatrina-style-stories.lovable.app/api/public/images/580bfba8-3b35-4f62-8876-c8fb96ce4c8b.jpg",
+    "source": "https://vatrina-style-stories.lovable.app/product/6c05cbe8-0653-43c0-8ca9-0ab45266cff9",
+    "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%A8%D9%8A%D8%AC%D8%A7%D9%85%D8%A7+Afima.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+  },
+  {
+    "slug": "afima-set",
+    "name": "طقم Afima ثلاث قطع",
+    "category": "أطقم منزلية",
+    "code": "3155",
+    "description": "",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "price": "١٬٧٠٠ ج.م",
+    "photo": "https://vatrina-style-stories.lovable.app/api/public/images/1f9136ff-2771-4cf6-91f4-1617fc1ca72f.jpg",
+    "source": "https://vatrina-style-stories.lovable.app/product/ec21ca97-6825-4526-be27-6242ae5c2277",
+    "whatsapp": "https://wa.me/201022648899?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B+%D9%81%D8%A7%D8%AA%D8%B1%D9%8A%D9%86%D8%A7%D8%8C+%D8%AD%D8%A7%D8%A8%D8%A9+%D8%A3%D8%B7%D9%84%D8%A8+%D8%B7%D9%82%D9%85+Afima+%D8%AB%D9%84%D8%A7%D8%AB+%D9%82%D8%B7%D8%B9.+%D9%85%D9%85%D9%83%D9%86+%D8%AA%D8%A3%D9%83%D9%8A%D8%AF+%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3+%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD+%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%D8%9F"
+  }
+];
+
+'use strict';
+const root = document.querySelector('#content');
+const slug = new URLSearchParams(location.search).get('product');
+const item = catalog.find(p => p.slug === slug);
+const tile = p => `<article class="tile" data-category="${p.category}"><a href="?product=${p.slug}"><figure class="tile-media"><img src="${p.photo}" alt="${p.name}" loading="lazy" decoding="async"></figure><div class="tile-meta"><h3>${p.name}</h3><bdi>${p.price}</bdi></div></a></article>`;
+const cats = [['الكل','https://vatrina-style-stories.lovable.app/assets/hero-vatrina-dazcSmld.jpg'],['بيجامات','https://vatrina-style-stories.lovable.app/api/public/images/fad8bed4-c50d-44a2-9795-269c4ae31131.jpg'],['إسدالات','https://vatrina-style-stories.lovable.app/api/public/images/25c65f0f-2120-4b5c-ac15-781f110b81dc.jpg'],['أطقم منزلية','https://vatrina-style-stories.lovable.app/api/public/images/1f9136ff-2771-4cf6-91f4-1617fc1ca72f.jpg']];
+const circles = `<nav class="circles" aria-label="تصفية التشكيلة">${cats.map(([c,img],i)=>`<button type="button" data-filter="${c}" aria-pressed="${i===0}"><span class="ring"><img src="${img}" alt=""></span><span class="ring-label">${c}</span></button>`).join('')}</nav>`;
+const how = `<section class="how" id="how"><div class="shell"><p class="eyebrow">من الشاشة لبابك</p><h2>الطلب في ٣ خطوات</h2><ol><li><span>٠١</span><strong>اختاري القطعة</strong><p>شوفي الخامة والمقاس والسعر.</p></li><li><span>٠٢</span><strong>ابعتي طلبك</strong><p>الزر بيفتح رسالة بالمنتج على واتساب.</p></li><li><span>٠٣</span><strong>نأكد معاكي</strong><p>نتفق على التوفّر والتوصيل قبل التأكيد.</p></li></ol></div></section>`;
+if (item) {
+  document.title = `${item.name} | ڤاترينا`;
+  root.innerHTML = `<section class="stage"><img src="${item.photo}" alt="${item.name}" fetchpriority="high"></section><section class="pdp shell"><p class="crumb"><a href="./">الرئيسية</a> <span>/</span> <a href="./#collection">${item.category}</a></p><h1>${item.name}</h1><bdi class="pdp-price">${item.price}</bdi>${item.description?`<p class="desc">${item.description}</p>`:''}<dl class="specs"><div><dt>المقاسات حسب الكتالوج</dt><dd>${item.sizes.join(' · ')}</dd></div>${item.code?`<div><dt>الكود</dt><dd><bdi>${item.code}</bdi></dd></div>`:''}</dl><p class="note">المقاس والتوصيل بيتأكدوا معاكي على واتساب.</p><div class="buy"><a class="cta" href="${item.whatsapp}" target="_blank" rel="noopener">اطلبي على واتساب</a><p class="fine">الزر بيفتح رسالة جاهزة. مفيش طلب بيتبعت تلقائي.</p></div></section><section class="shell related"><p class="eyebrow">من نفس التشكيلة</p><h2>ممكن يعجبك كمان</h2><div class="grid">${catalog.filter(p=>p!==item).map(tile).join('')}</div></section>`;
+} else {
+  root.innerHTML = `<section class="masthead"><img src="https://vatrina-style-stories.lovable.app/assets/hero-vatrina-dazcSmld.jpg" alt="قماش ساتان وردي وشنطة بلون خمري من صور متجر ڤاترينا" fetchpriority="high"><div class="masthead-copy"><p class="eyebrow">تشكيلة ڤاترينا</p><h1>كل اللي<br>تحتاجيه لبيتك</h1><p>بيجامات، إسدالات وأطقم منزلية — اختاري اللي يشبهك.</p><a class="cta" href="#collection">تسوقي الآن</a></div></section><section class="shell collection" id="collection"><div class="head"><h2>التشكيلة</h2><p>٤ قطع مختارة</p></div>${circles}<div class="grid">${catalog.map(tile).join('')}</div></section>${how}`;
+  root.querySelector('.circles').addEventListener('click', e => { const b = e.target.closest('[data-filter]'); if (!b) return; for (const f of root.querySelectorAll('[data-filter]')) f.setAttribute('aria-pressed', String(f===b)); for (const t of root.querySelectorAll('[data-category]')) t.hidden = b.dataset.filter !== 'الكل' && t.dataset.category !== b.dataset.filter; });
+}
+</script></body></html>
