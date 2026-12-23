@@ -55,7 +55,7 @@ for (const p of ordered) {
 }
 
 const write = (file, body) => writeFileSync(new URL('../' + file, import.meta.url), body);
-write('catalog.js', 'const catalog = ' + JSON.stringify(catalog, null, 1) + ';\n');
+write('catalog.js', 'const catalog = ' + JSON.stringify(catalog) + ';\n');
 const matrix = {};
 for (const p of ordered) {
   const mats = (p.materials || []).filter(m => m && m.name && (m.sizes || []).length);
