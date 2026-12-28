@@ -412,3 +412,7 @@ body:has(.drawer.open) .cartbar{display:none}
 .gmore-btn{display:block;margin:18px auto 6px;padding:11px 22px;border:1px solid currentColor;border-radius:999px;background:transparent;font:inherit;font-weight:600;cursor:pointer}
 .gmore-btn .grest{opacity:.65;font-weight:400;font-size:.85em}
 .photo-note{margin:.55rem 0 0;font-size:.78rem;line-height:1.6;color:var(--muted);text-align:center;letter-spacing:.01em}
+
+/* badge */
+.card .product-image{position:relative}
+.card .new-tag{position:absolute;top:8px;inset-inline-start:8px;z-index:2;background:#5b2437;color:#fff;font-size:.68rem;line-height:1;padding:.35rem .55rem;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.18)}

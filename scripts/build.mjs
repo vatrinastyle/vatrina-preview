@@ -42,7 +42,8 @@ const catalog = ordered.map(p => ({
   price: priceText(p),
   photo: p.photo || '',
   photos: p.photos || [],
-  photoNote: p.photoNote || ''
+  photoNote: p.photoNote || '',
+  badge: p.badge || ''
 }));
 
 const prices = {};

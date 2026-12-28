@@ -280,7 +280,7 @@
     }).join('') + '</div><p class="vname">اللون: ' + esc(vs[0].name) + '</p>';
   };
   var cardHtml = function (p) {
-    return '<article class="card" data-slug="' + esc(p.slug) + '"><a href="p/' + esc(p.slug) + '.html"><div class="product-image"><img src="' + esc(img(p.photo)) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async"></div><div class="card-copy"><h3>' + esc(p.name) + '</h3>' + (p.price ? '<bdi class="price">' + esc(p.price) + '</bdi>' : '') + '</div></a>' + dots(p) + '</article>';
+    return '<article class="card" data-slug="' + esc(p.slug) + '"><a href="p/' + esc(p.slug) + '.html"><div class="product-image">' + (p.badge ? '<span class="new-tag">' + esc(p.badge) + '</span>' : '') + '<img src="' + esc(img(p.photo)) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async"></div><div class="card-copy"><h3>' + esc(p.name) + '</h3>' + (p.price ? '<bdi class="price">' + esc(p.price) + '</bdi>' : '') + '</div></a>' + dots(p) + '</article>';
   };
   var waAsk = function (s) { return 'https://wa.me/' + WA + '?text=' + encodeURIComponent('عايزة أعرف المتاح في ' + s); };
   var soon = function (s) {
