@@ -417,3 +417,18 @@
 
   render();
 })();
+
+/* keep the sticky section bar flush under the sticky header */
+(function () {
+  var h = document.querySelector('header.site');
+  if (!h) return;
+  var root = document.documentElement, last = '';
+  function sync() {
+    var v = Math.round(h.getBoundingClientRect().height) + 'px';
+    if (v !== last) { last = v; root.style.setProperty('--hdr', v); }
+  }
+  sync();
+  addEventListener('resize', sync, { passive: true });
+  addEventListener('load', sync);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(sync);
+})();

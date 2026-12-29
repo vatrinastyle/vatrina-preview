@@ -249,7 +249,7 @@ header.site .contact{font-size:.84rem}
 .cartbtn{min-height:40px;font-size:.84rem}
 
 /* section bar */
-.sectbar{position:sticky;top:56px;z-index:44;background:rgba(251,248,243,.97);backdrop-filter:blur(10px);border-block-end:1px solid var(--line)}
+.sectbar{position:sticky;top:var(--hdr,56px);z-index:44;background:rgba(251,248,243,.97);backdrop-filter:blur(10px);border-block-end:1px solid var(--line)}
 .sectbar .in{display:flex;gap:.45rem;overflow-x:auto;padding:.55rem 1rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .sectbar .in::-webkit-scrollbar{display:none}
 .sectbar button{flex:0 0 auto;display:inline-flex;align-items:center;gap:.4rem;min-height:38px;padding:0 .95rem;border:1px solid var(--line);background:#fff;border-radius:999px;font:inherit;font-size:.85rem;cursor:pointer;white-space:nowrap}
@@ -374,7 +374,7 @@ body:has(.drawer.open) .cartbar{display:none}
 @media (min-width:900px){
   header.site{display:grid;grid-template-columns:auto 1fr auto;min-height:62px;padding-inline:0}
   header.site nav{display:flex}
-  .sectbar{top:62px}
+  .sectbar{top:var(--hdr,62px)}
   .sectbar .in{justify-content:center;padding-inline:1.5rem}
   .tools{grid-template-columns:1fr auto;align-items:center;gap:.8rem}
   .tools .srow{flex:0 0 auto}
