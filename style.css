@@ -354,7 +354,7 @@ body:has(.drawer.open) .cartbar{display:none}
 
 /* product page polish */
 .detail h1{font-size:clamp(1.5rem,5.5vw,2.1rem)}
-.detail-image{border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;justify-content:center}
+.detail-image{border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;justify-content:center;width:fit-content;max-width:100%;margin-inline:auto}
 .detail-image img{max-height:54vh;width:auto;max-width:100%;object-fit:contain}
 .detail-price{font-family:var(--f-body);font-size:19px;font-weight:500}
 .detail .order-box .button{background:var(--accent)}

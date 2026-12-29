@@ -92,7 +92,9 @@ for (const p of ordered) {
     .replace(/<meta property="og:description" content="[^"]*">/, '<meta property="og:description" content="' + desc + '">')
     .replace(/<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="' + url + '">')
     .replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="' + url + '">')
-    .replace('<head>', '<head><base href="../"><script>window.__PRODUCT__=' + JSON.stringify(p.slug) + ';window.__WA__=' + JSON.stringify(p.whatsapp || '') + ';</script>');
+    .replace('<head>', '<head><base href="../"><script>window.__PRODUCT__=' + JSON.stringify(p.slug) + ';window.__WA__=' + JSON.stringify(p.whatsapp || '') + ';</script>'
+      + '<link rel="preload" as="image" fetchpriority="high" href="' + String(p.photo || '').replace('img/', 'img/w/').replace(/\.jpe?g$/i, '.webp') + '">'
+      );
   writeFileSync(new URL('../p/' + p.slug + '.html', import.meta.url), page);
 }
 const urls = ['', 'about.html', 'shipping.html', 'contact.html'].map(u => SITE_URL + u)
