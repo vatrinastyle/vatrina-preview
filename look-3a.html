@@ -1,0 +1,57 @@
+<!doctype html><html lang="ar-EG" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>ڤاترينا — معاينة الاتجاه الأول</title>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/tajawal-400-arabic.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/amiri-700-arabic.woff2">
+<style>
+@font-face{font-family:Tajawal;src:url(fonts/tajawal-400-arabic.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Amiri;src:url(fonts/amiri-700-arabic.woff2) format('woff2');font-weight:700;font-display:swap}
+:root{--bg:#fff;--ink:#241f21;--muted:#7d7472;--accent:#682743;--line:#ece7e3;--wrap:1180px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Tajawal,system-ui,sans-serif;font-weight:400;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.bar{background:#f6efe9;color:#5b4a44;text-align:center;font-size:12px;padding:7px 10px;letter-spacing:.01em}
+header{position:sticky;top:0;z-index:9;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{max-width:var(--wrap);margin:0 auto;padding:14px 20px 12px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.wm{font-family:Amiri,serif;font-size:30px;line-height:1;color:var(--accent)}
+.hd .cta{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:9px 16px;color:var(--accent)}
+.chips{max-width:var(--wrap);margin:0 auto;padding:0 20px 12px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:0 0 auto;font:inherit;font-size:13px;color:#6f6462;background:none;border:0;border-bottom:1px solid transparent;padding:6px 2px;cursor:pointer}
+.chips button[aria-pressed=true]{color:var(--accent);border-bottom-color:var(--accent)}
+.head{max-width:var(--wrap);margin:0 auto;padding:34px 20px 18px}
+.head h1{font-family:Amiri,serif;font-weight:700;font-size:clamp(26px,4vw,38px);margin:0 0 6px;letter-spacing:0}
+.head p{margin:0;color:var(--muted);font-size:14px}
+.count{font-size:12px;color:var(--muted);padding:0 20px 14px;max-width:var(--wrap);margin:0 auto}
+.grid{max-width:var(--wrap);margin:0 auto;padding:0 20px 60px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
+.card{display:block}
+.ph{position:relative;aspect-ratio:4/5;background:#f4efeb;overflow:hidden}
+.ph img{transition:transform .5s ease}
+.card:hover .ph img{transform:scale(1.03)}
+.nm{font-size:14px;line-height:1.5;margin:10px 0 3px;font-weight:400}
+.pr{font-size:13px;color:var(--accent);letter-spacing:.01em}
+.bdg{position:absolute;inset-block-start:10px;inset-inline-start:10px;background:#fff;color:var(--accent);font-size:11px;padding:4px 8px;border-radius:2px}
+footer{border-top:1px solid var(--line);padding:26px 20px 40px;text-align:center;color:var(--muted);font-size:12px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 22px}.hd{padding:20px 26px 14px}.chips{padding:0 26px 14px}.head{padding:56px 26px 22px}}
+</style></head><body>
+<div class="bar">معاينة اتجاه — مش المتجر النهائي</div>
+<header><div class="hd"><a class="wm" href="./">Vatrina</a><a class="cta" href="https://wa.me/201022648899">اطلبي على واتساب</a></div>
+<div class="chips" id="chips"></div></header>
+<div class="head"><h1 id="ttl">التشكيلة</h1><p>قطع مختارة، الأسعار ظاهرة، والطلب على واتساب.</p></div>
+<div class="count" id="cnt"></div>
+<main class="grid" id="grid"></main>
+<footer>ڤاترينا — معاينة خاصة</footer>
+<script src="catalog.js"></script>
+<script>
+const secs=[...new Set(catalog.map(p=>p.category||'منوّع'))];
+const chips=document.getElementById('chips'),grid=document.getElementById('grid'),ttl=document.getElementById('ttl'),cnt=document.getElementById('cnt');
+function money(p){return p.price&&p.price.trim()?p.price:'السعر على واتساب'}
+function wa(p){return 'https://wa.me/201022648899?text='+encodeURIComponent('مرحباً فاترينا، حابة أطلب '+(p.name||'')+'. ممكن تأكيد المقاس المتاح والتوصيل؟')}
+function render(sec){
+  const list=catalog.filter(p=>(p.category||'منوّع')===sec);
+  ttl.textContent=sec; cnt.textContent=list.length+' قطعة';
+  grid.innerHTML=list.map(p=>'<a class="card" href="'+wa(p)+'" target="_blank" rel="noopener"><div class="ph">'+(p.badge?'<span class="bdg">'+p.badge+'</span>':'')+'<img loading="lazy" src="'+p.photo.replace(/\.jpg$/,'.webp').replace('/img/','/img/w/')+'" alt="'+p.name.replace(/"/g,'&quot;')+'"></div><div class="nm">'+p.name+'</div><div class="pr">'+money(p)+'</div></a>').join('');
+}
+chips.innerHTML=secs.map((s,i)=>'<button type="button" aria-pressed="'+(i===0)+'">'+s+'</button>').join('');
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...chips.children].forEach(c=>c.setAttribute('aria-pressed',String(c===b)));render(b.textContent);window.scrollTo({top:0,behavior:'smooth'})});
+render(secs[0]);
+</script></body></html>
