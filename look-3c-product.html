@@ -41,7 +41,7 @@ h1{font-size:19px;line-height:1.55;margin:8px 0 6px;font-weight:400}
 .bottom a.main{flex:1;display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:12px;background:var(--accent);color:#fff;font-size:15px}
 .bottom .p{font-size:15px;color:var(--accent);font-variant-numeric:tabular-nums;padding-inline:6px;white-space:nowrap}
 footer{padding:20px 16px 34px;text-align:center;color:var(--muted);font-size:12px}
-@media(min-width:760px){.shots{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;padding:22px 0 0;align-items:start;overflow:visible}.shots figure{flex:none;aspect-ratio:4/5}.shots .side{display:grid;gap:10px}.shots .side figure{aspect-ratio:1/1}.info{padding:22px 0 8px}.note{margin:0 0 18px}.rel .grid{grid-template-columns:repeat(4,minmax(0,1fr));padding:0 0 12px}}
+@media(min-width:760px){.pdp{display:grid;grid-template-columns:1.08fr .92fr;gap:30px;align-items:start;padding:24px 0 6px}.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0;overflow:visible}.shots figure{flex:none;aspect-ratio:4/5}.shots figure:first-child{grid-column:1/-1;aspect-ratio:16/11}.info{padding:0 0 8px}.note{margin:0 0 18px}.rel .grid{grid-template-columns:repeat(4,minmax(0,1fr));padding:0 0 12px}.bottom{position:static;padding:0;border:0;background:none;backdrop-filter:none;margin-block:6px 20px}.bottom a.main{min-width:280px;flex:none}body{padding-bottom:0}}
 </style></head><body>
 <div class="bar">معاينة اتجاه — مش المتجر النهائي</div>
 <header><div class="hd"><a class="wm" href="look-3c.html">Vatrina</a><a class="back" href="look-3c.html">← التشكيلة</a></div></header>
@@ -57,10 +57,10 @@ const wa='https://wa.me/201022648899?text='+encodeURIComponent('مرحباً ف�
 const photos=(p.photos&&p.photos.length?p.photos:[p.photo]).map(img);
 const rel=catalog.filter(x=>(x.category||'')===(p.category||'')&&x.slug!==p.slug).slice(0,4);
 document.title=p.name+' — ڤاترينا (معاينة)';
-document.getElementById('main').innerHTML='<div class="shots">'+photos.map((s,i)=>'<figure><img '+(i?'loading="lazy"':'fetchpriority="high"')+' src="'+s+'" alt="'+p.name.replace(/"/g,'&quot;')+'"></figure>').join('')+'</div>'+
+document.getElementById('main').innerHTML='<div class="pdp"><div class="shots">'+photos.map((s,i)=>'<figure><img '+(i?'loading="lazy"':'fetchpriority="high"')+' src="'+s+'" alt="'+p.name.replace(/"/g,'&quot;')+'"></figure>').join('')+'</div>'+
 '<div class="info"><div class="pr'+(priced?'':' wapp')+'">'+(priced?p.price:'السعر على واتساب')+'</div><h1>'+p.name+'</h1>'+(p.description?'<p class="desc">'+p.description+'</p>':'')+
 (p.sizes&&p.sizes.length?'<p class="lbl">المقاسات المتاحة</p><ul class="sizes">'+p.sizes.map((s,i)=>'<li aria-current="'+(i===0)+'">'+s+'</li>').join('')+'</ul>':'')+'</div>'+
-'<div class="note">الطلب على واتساب — بنأكد المقاس والتوفّر والتوصيل قبل الشحن. الدفع عند الاستلام.</div>'+
+'</div></div><div class="note">الطلب على واتساب — بنأكد المقاس والتوفّر والتوصيل قبل الشحن. الدفع عند الاستلام.</div>'+
 (rel.length?'<section class="rel"><h2>من نفس القسم</h2><div class="grid">'+rel.map(r=>'<a class="c" href="look-3c-product.html?slug='+r.slug+'"><div class="ph"><img loading="lazy" src="'+img(r.photo)+'" alt=""></div><div class="b"><div class="p">'+((r.price&&r.price.trim()&&!r.price.includes('واتساب'))?r.price:'على واتساب')+'</div><div class="n">'+r.name+'</div></div></a>').join('')+'</div></section>':'')+
 '<footer>ڤاترينا — معاينة خاصة</footer>';
 document.getElementById('bprice').textContent=priced?p.price:'على واتساب';
