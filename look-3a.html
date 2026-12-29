@@ -49,7 +49,7 @@ function wa(p){return 'https://wa.me/201022648899?text='+encodeURIComponent('م�
 function render(sec){
   const list=catalog.filter(p=>(p.category||'منوّع')===sec);
   ttl.textContent=sec; cnt.textContent=list.length+' قطعة';
-  grid.innerHTML=list.map(p=>'<a class="card" href="'+wa(p)+'" target="_blank" rel="noopener"><div class="ph">'+(p.badge?'<span class="bdg">'+p.badge+'</span>':'')+'<img loading="lazy" src="'+p.photo.replace(/\.jpg$/,'.webp').replace('/img/','/img/w/')+'" alt="'+p.name.replace(/"/g,'&quot;')+'"></div><div class="nm">'+p.name+'</div><div class="pr">'+money(p)+'</div></a>').join('');
+  grid.innerHTML=list.map(p=>'<a class="card" href="'+wa(p)+'" target="_blank" rel="noopener"><div class="ph">'+(p.badge?'<span class="bdg">'+p.badge+'</span>':'')+'<img loading="lazy" src="'+p.photo.replace(/^img\//,'img/w/').replace(/\.jpg$/,'.webp')+'" alt="'+p.name.replace(/"/g,'&quot;')+'"></div><div class="nm">'+p.name+'</div><div class="pr">'+money(p)+'</div></a>').join('');
 }
 chips.innerHTML=secs.map((s,i)=>'<button type="button" aria-pressed="'+(i===0)+'">'+s+'</button>').join('');
 chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...chips.children].forEach(c=>c.setAttribute('aria-pressed',String(c===b)));render(b.textContent);window.scrollTo({top:0,behavior:'smooth'})});
