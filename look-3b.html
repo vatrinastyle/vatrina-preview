@@ -1,0 +1,57 @@
+<!doctype html><html lang="ar-EG" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>ڤاترينا — معاينة الاتجاه الثاني</title>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/tajawal-400-arabic.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/amiri-700-arabic.woff2">
+<style>
+@font-face{font-family:Tajawal;src:url(fonts/tajawal-400-arabic.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Amiri;src:url(fonts/amiri-700-arabic.woff2) format('woff2');font-weight:700;font-display:swap}
+:root{--bg:#fdfbf8;--ink:#241d1f;--muted:#8a7d79;--accent:#6b2338;--line:#eee6df;--wrap:1120px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Tajawal,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.bar{background:#6b2338;color:#fdf3ee;text-align:center;font-size:11.5px;padding:8px;letter-spacing:.06em}
+header{background:var(--bg);border-bottom:1px solid var(--line)}
+.hd{max-width:var(--wrap);margin:0 auto;padding:22px 24px;display:flex;align-items:center;justify-content:space-between}
+.wm{font-family:Amiri,serif;font-size:32px;color:var(--accent);line-height:1}
+.hd a.cta{font-size:12.5px;color:var(--muted);letter-spacing:.02em}
+.hero{max-width:var(--wrap);margin:0 auto;padding:26px 24px 10px;display:grid;gap:18px}
+.hero figure{margin:0;aspect-ratio:16/11;overflow:hidden;background:#f2ece6}
+.hero .txt{padding:6px 2px 0}
+.hero .kick{font-size:11.5px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
+.hero h1{font-family:Amiri,serif;font-weight:700;font-size:clamp(30px,5.4vw,52px);line-height:1.14;margin:12px 0 10px}
+.hero p{color:#5d514d;font-size:15px;line-height:1.8;margin:0;max-width:34ch}
+.sec{max-width:var(--wrap);margin:0 auto;padding:44px 24px 8px}
+.sec h2{font-family:Amiri,serif;font-weight:700;font-size:clamp(22px,3vw,30px);margin:0}
+.sec .sub{color:var(--muted);font-size:13px;margin-top:6px}
+.grid{max-width:var(--wrap);margin:0 auto;padding:26px 24px 70px;display:grid;grid-template-columns:1fr;gap:44px 26px}
+.card{display:block}
+.card .ph{aspect-ratio:4/5;overflow:hidden;background:#f3ece6}
+.card .ph img{transition:transform .7s ease}
+.card:hover .ph img{transform:scale(1.02)}
+.card .meta{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:14px 2px 0;border-top:1px solid var(--line);margin-top:14px}
+.card .nm{font-size:15px;line-height:1.6;max-width:70%}
+.card .pr{font-size:14px;color:var(--accent);white-space:nowrap;font-variant-numeric:tabular-nums}
+.more{max-width:var(--wrap);margin:0 auto;padding:0 24px 70px}
+.more a{display:inline-block;font-size:13px;letter-spacing:.05em;border-bottom:1px solid var(--accent);padding-bottom:3px;color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:30px 24px 46px;text-align:center;color:var(--muted);font-size:12px}
+@media(min-width:760px){.hero{grid-template-columns:1.15fr .85fr;align-items:center;gap:44px;padding:44px 24px 20px}.hero .txt{padding:0}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1080px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style></head><body>
+<div class="bar">معاينة اتجاه — مش المتجر النهائي</div>
+<header><div class="hd"><a class="wm" href="./">Vatrina</a><a class="cta" href="https://wa.me/201022648899">اطلبي على واتساب ↗</a></div></header>
+<section class="hero"><figure><img id="heroImg" alt=""></figure><div class="txt"><div class="kick">ڤاترينا</div><h1>هدوء، قماش حقيقي،<br>وتفاصيل تفرق.</h1><p>قطع مختارة للبيت — قطيفة، ساتان، وتريكو. الأسعار ظاهرة، والطلب على واتساب في خطوتين.</p></div></section>
+<div class="sec"><h2 id="ttl">التشكيلة</h2><div class="sub" id="sub"></div></div>
+<main class="grid" id="grid"></main>
+<div class="more"><a id="more" href="#">شوفي القسم كامل ↗</a></div>
+<footer>ڤاترينا — معاينة خاصة</footer>
+<script src="catalog.js"></script>
+<script>
+const sec='أرواب وأطقم';
+const list=catalog.filter(p=>(p.category||'')===sec);
+const priced=list.filter(p=>p.price&&p.price.trim()&&!p.price.includes('واتساب'));
+const img=p=>p.photo.replace(/^img\//,'img/w/').replace(/\.jpg$/,'.webp');
+document.getElementById('heroImg').src=img(priced[0]||list[0]);
+document.getElementById('ttl').textContent=sec;
+document.getElementById('sub').textContent=priced.length+' قطعة بأسعار ظاهرة من '+list.length;
+document.getElementById('grid').innerHTML=list.slice(0,9).map(p=>'<a class="card" href="https://wa.me/201022648899?text='+encodeURIComponent('مرحباً فاترينا، حابة أطلب '+(p.name||'')+'. ممكن تأكيد المقاس المتاح والتوصيل؟')+'" target="_blank" rel="noopener"><div class="ph"><img loading="lazy" src="'+img(p)+'" alt="'+p.name.replace(/"/g,'&quot;')+'"></div><div class="meta"><div class="nm">'+p.name+'</div><div class="pr">'+(p.price&&p.price.trim()&&!p.price.includes('واتساب')?p.price:'على واتساب')+'</div></div></a>').join('');
+</script></body></html>
