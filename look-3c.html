@@ -1,0 +1,56 @@
+<!doctype html><html lang="ar-EG" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>ڤاترينا — معاينة الاتجاه الثالث</title>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/tajawal-400-arabic.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/amiri-700-arabic.woff2">
+<style>
+@font-face{font-family:Tajawal;src:url(fonts/tajawal-400-arabic.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Amiri;src:url(fonts/amiri-700-arabic.woff2) format('woff2');font-weight:700;font-display:swap}
+:root{--bg:#fffdfb;--ink:#211c1e;--muted:#8b7f7b;--accent:#6b2338;--soft:#f7f1ec;--line:#eee6df;--wrap:960px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Tajawal,system-ui,sans-serif;padding-bottom:78px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.bar{background:var(--soft);color:#6f5f59;text-align:center;font-size:11.5px;padding:7px}
+header{position:sticky;top:0;z-index:9;background:rgba(255,253,251,.96);border-bottom:1px solid var(--line)}
+.hd{max-width:var(--wrap);margin:0 auto;padding:14px 18px;display:flex;align-items:center;justify-content:space-between}
+.wm{font-family:Amiri,serif;font-size:28px;color:var(--accent);line-height:1}
+.hd .mini{font-size:12.5px;color:var(--muted)}
+.tabs{max-width:var(--wrap);margin:0 auto;display:flex;gap:8px;padding:0 14px 12px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:0 0 auto;font:inherit;font-size:13px;padding:10px 15px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#6f6462;min-height:44px}
+.tabs button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.grid{max-width:var(--wrap);margin:0 auto;padding:14px 14px 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.card .ph{aspect-ratio:4/5;background:var(--soft);position:relative}
+.card .body{padding:10px 12px 14px;display:flex;flex-direction:column;gap:4px}
+.card .pr{font-size:17px;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.2}
+.card .pr.wapp{font-size:13px;color:#8b7f7b}
+.card .nm{font-size:13px;line-height:1.55;color:#3a3234;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .go{margin-top:8px;display:flex;align-items:center;justify-content:center;min-height:40px;border-radius:10px;background:var(--soft);color:var(--accent);font-size:13px}
+.bottom{position:fixed;inset-inline:0;inset-block-end:0;z-index:10;background:rgba(255,253,251,.97);border-top:1px solid var(--line);padding:10px 14px max(10px,env(safe-area-inset-bottom));backdrop-filter:blur(10px)}
+.bottom .row{max-width:var(--wrap);margin:0 auto;display:flex;gap:10px;align-items:center}
+.bottom a.main{flex:1;display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:12px;background:var(--accent);color:#fff;font-size:15px}
+.bottom a.alt{min-height:52px;min-width:52px;display:flex;align-items:center;justify-content:center;border-radius:12px;border:1px solid var(--line);font-size:13px;color:var(--accent);padding-inline:14px}
+footer{padding:24px 18px 34px;text-align:center;color:var(--muted);font-size:12px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+</style></head><body>
+<div class="bar">معاينة اتجاه — مش المتجر النهائي</div>
+<header><div class="hd"><a class="wm" href="./">Vatrina</a><span class="mini" id="cnt"></span></div><div class="tabs" id="tabs"></div></header>
+<main class="grid" id="grid"></main>
+<footer>ڤاترينا — معاينة خاصة</footer>
+<div class="bottom"><div class="row"><a class="alt" href="#tabs">الأقسام</a><a class="main" href="https://wa.me/201022648899">اطلبي على واتساب</a></div></div>
+<script src="catalog.js"></script>
+<script>
+const secs=['أرواب وأطقم',...[...new Set(catalog.map(p=>p.category||'منوّع'))].filter(s=>s!=='أرواب وأطقم')];
+const tabs=document.getElementById('tabs'),grid=document.getElementById('grid'),cnt=document.getElementById('cnt');
+const img=p=>p.photo.replace(/^img\//,'img/w/').replace(/\.jpg$/,'.webp');
+const wa=p=>'https://wa.me/201022648899?text='+encodeURIComponent('مرحباً فاترينا، حابة أطلب '+(p.name||'')+'. ممكن تأكيد المقاس المتاح والتوصيل؟');
+function priced(p){return p.price&&p.price.trim()&&!p.price.includes('واتساب')}
+function render(sec){
+  const list=catalog.filter(p=>(p.category||'منوّع')===sec);
+  cnt.textContent=list.length+' قطعة';
+  grid.innerHTML=list.map(p=>'<a class="card" href="'+wa(p)+'" target="_blank" rel="noopener"><div class="ph"><img loading="lazy" src="'+img(p)+'" alt="'+p.name.replace(/"/g,'&quot;')+'"></div><div class="body"><div class="pr'+(priced(p)?'':' wapp')+'">'+(priced(p)?p.price:'على واتساب')+'</div><div class="nm">'+p.name+'</div><div class="go">اطلبي</div></div></a>').join('');
+}
+tabs.innerHTML=secs.map((s,i)=>'<button type="button" aria-pressed="'+(i===0)+'">'+s+'</button>').join('');
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...tabs.children].forEach(c=>c.setAttribute('aria-pressed',String(c===b)));render(b.textContent)});
+render(secs[0]);
+</script></body></html>
