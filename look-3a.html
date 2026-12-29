@@ -42,7 +42,7 @@ footer{border-top:1px solid var(--line);padding:26px 20px 40px;text-align:center
 <footer>ڤاترينا — معاينة خاصة</footer>
 <script src="catalog.js"></script>
 <script>
-const secs=[...new Set(catalog.map(p=>p.category||'منوّع'))];
+const secs=['أرواب وأطقم',...[...new Set(catalog.map(p=>p.category||'منوّع'))].filter(s=>s!=='أرواب وأطقم')];
 const chips=document.getElementById('chips'),grid=document.getElementById('grid'),ttl=document.getElementById('ttl'),cnt=document.getElementById('cnt');
 function money(p){return p.price&&p.price.trim()?p.price:'السعر على واتساب'}
 function wa(p){return 'https://wa.me/201022648899?text='+encodeURIComponent('مرحباً فاترينا، حابة أطلب '+(p.name||'')+'. ممكن تأكيد المقاس المتاح والتوصيل؟')}
