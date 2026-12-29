@@ -30,12 +30,19 @@ header{position:sticky;top:0;z-index:9;background:rgba(255,253,251,.96);border-b
 .bottom .row{max-width:var(--wrap);margin:0 auto;display:flex;gap:10px;align-items:center}
 .bottom a.main{flex:1;display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:12px;background:var(--accent);color:#fff;font-size:15px}
 .bottom a.alt{min-height:52px;min-width:52px;display:flex;align-items:center;justify-content:center;border-radius:12px;border:1px solid var(--line);font-size:13px;color:var(--accent);padding-inline:14px}
+.steps{max-width:var(--wrap);margin:8px auto 0;padding:18px 16px 8px;border-top:1px solid var(--line)}
+.steps h2{font-size:14px;font-weight:400;color:var(--muted);margin:0 0 12px}
+.steps ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.steps li{display:flex;gap:10px;align-items:center;font-size:13.5px;color:#3a3234}
+.steps b{min-width:24px;height:24px;border-radius:999px;background:var(--soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:12px}
+.links{display:flex;gap:16px;flex-wrap:wrap;padding:16px 0 4px;font-size:12.5px;color:var(--muted)}
 footer{padding:24px 18px 34px;text-align:center;color:var(--muted);font-size:12px}
 @media(min-width:760px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
 </style></head><body>
 <div class="bar">معاينة اتجاه — مش المتجر النهائي</div>
 <header><div class="hd"><a class="wm" href="./">Vatrina</a><span class="mini" id="cnt"></span></div><div class="tabs" id="tabs"></div></header>
 <main class="grid" id="grid"></main>
+<section class="steps"><h2>الطلب في ٣ خطوات</h2><ol><li><b>١</b> اختاري القطعة والمقاس</li><li><b>٢</b> ابعتيلنا على واتساب</li><li><b>٣</b> نأكد التوفّر والتوصيل، والدفع عند الاستلام</li></ol><div class="links"><a href="shipping.html">الشحن والتوصيل</a><a href="contact.html">تواصلي معنا</a><a href="prices.html">الأسعار</a></div></section>
 <footer>ڤاترينا — معاينة خاصة</footer>
 <div class="bottom"><div class="row"><a class="alt" href="#tabs">الأقسام</a><a class="main" href="https://wa.me/201022648899">اطلبي على واتساب</a></div></div>
 <script src="catalog.js"></script>
@@ -48,7 +55,7 @@ function priced(p){return p.price&&p.price.trim()&&!p.price.includes('واتسا
 function render(sec){
   const list=catalog.filter(p=>(p.category||'منوّع')===sec);
   cnt.textContent=list.length+' قطعة';
-  grid.innerHTML=list.map(p=>'<a class="card" href="'+wa(p)+'" target="_blank" rel="noopener"><div class="ph"><img loading="lazy" src="'+img(p)+'" alt="'+p.name.replace(/"/g,'&quot;')+'"></div><div class="body"><div class="pr'+(priced(p)?'':' wapp')+'">'+(priced(p)?p.price:'على واتساب')+'</div><div class="nm">'+p.name+'</div><div class="go">اطلبي</div></div></a>').join('');
+  grid.innerHTML=list.map(p=>'<a class="card" href="look-3c-product.html?slug='+p.slug+'"><div class="ph"><img loading="lazy" src="'+img(p)+'" alt="'+p.name.replace(/"/g,'&quot;')+'"></div><div class="body"><div class="pr'+(priced(p)?'':' wapp')+'">'+(priced(p)?p.price:'على واتساب')+'</div><div class="nm">'+p.name+'</div><div class="go">شوفي القطعة</div></div></a>').join('');
 }
 tabs.innerHTML=secs.map((s,i)=>'<button type="button" aria-pressed="'+(i===0)+'">'+s+'</button>').join('');
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...tabs.children].forEach(c=>c.setAttribute('aria-pressed',String(c===b)));render(b.textContent)});
