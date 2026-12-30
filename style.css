@@ -259,7 +259,7 @@ header.site .contact{font-size:.84rem}
 .sectbar .in{display:flex;gap:.45rem;overflow-x:auto;padding:.55rem 1rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .sectbar .in::-webkit-scrollbar{display:none}
 .sectbar button{flex:0 0 auto;display:inline-flex;align-items:center;gap:.4rem;min-height:38px;padding:0 .95rem;border:1px solid var(--line);background:#fff;border-radius:999px;font:inherit;font-size:.85rem;cursor:pointer;white-space:nowrap}
-.sectbar button b{font-weight:400;font-size:.7rem;color:var(--muted)}
+.sectbar button b{font-weight:500;font-size:.78rem;color:var(--muted);letter-spacing:.01em}
 .sectbar button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
 .sectbar button[aria-pressed=true] b{color:rgba(255,255,255,.75)}
 
@@ -292,7 +292,7 @@ header.site .contact{font-size:.84rem}
 .card .dots{margin-block-start:.4rem}
 .group-head{display:flex;align-items:baseline;justify-content:space-between;gap:.6rem;margin-block-end:.65rem;border-block-end:1px solid var(--line);padding-block-end:.4rem}
 .group-head h3{font-size:1.2rem}
-.gcount{font-size:.74rem;color:var(--muted)}
+.gcount{font-size:.82rem;font-weight:500;color:var(--muted)}
 .group+.group{margin-block-start:2rem}
 
 /* coming soon section */
