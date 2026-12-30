@@ -16,7 +16,7 @@
 :root{--bg:#fdfcfb;--ink:#2e2a2c;--muted:#6b6360;--accent:#682743;--soft:#f7efea;--line:#eae4de;--surface:#f6f2ee;--wrap:1200px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:1rem}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Tajawal,Arial,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:VatNum,Tajawal,Arial,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p,figure,ol,ul{margin:0}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit}
@@ -217,12 +217,18 @@ body:has(.detail){padding-block-end:4.5rem}
 .shipnote{font-size:.72rem;color:#8a7a6a;margin:.35rem 0 0}
 
 
+/* digits: Tajawal's arabic subset ships without arabic-indic digit glyphs, so ٤ ٥ ٨
+   fell back and read as other numbers. This face covers digits only (unicode-range),
+   so every count, price and date uses a font that really has ٠-٩ while the arabic
+   letters keep Tajawal. */
+@font-face{font-family:'VatNum';font-style:normal;font-weight:100 900;font-display:swap;src:local('Tahoma'),local('Segoe UI'),local('DejaVu Sans'),local('Noto Sans Arabic'),local('Liberation Sans'),local('Arial');unicode-range:U+0660-0669, U+06F0-06F9;}
+
 /* ================= Vatrina design v2 (type + organization layer) ================= */
 :root{
   --ink:#191510;--bg:#fbf8f3;--muted:#6f6559;--accent:#5b2437;--soft:#f3ebdf;
   --line:#e8ddcc;--surface:#f8f2e8;--gold:#a8823f;
-  --f-body:'Tajawal',system-ui,-apple-system,'Segoe UI',sans-serif;
-  --f-head:'Amiri','Times New Roman',serif;
+  --f-body:'VatNum','Tajawal',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --f-head:'VatNum','Amiri','Times New Roman',serif;
 }
 body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-weight:400;line-height:1.7;font-size:16px}
 h1,h2,h3,.wordmark span{font-family:var(--f-head);font-weight:700;letter-spacing:0}
