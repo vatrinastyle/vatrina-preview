@@ -221,7 +221,7 @@ body:has(.detail){padding-block-end:4.5rem}
    fell back and read as other numbers. This face covers digits only (unicode-range),
    so every count, price and date uses a font that really has ٠-٩ while the arabic
    letters keep Tajawal. */
-@font-face{font-family:'VatNum';font-style:normal;font-weight:100 900;font-display:swap;src:local('Tahoma'),local('Segoe UI'),local('DejaVu Sans'),local('Noto Sans Arabic'),local('Liberation Sans'),local('Arial');unicode-range:U+0660-0669, U+06F0-06F9;}
+@font-face{font-family:'VatNum';font-style:normal;font-weight:100 900;font-display:swap;src:local('Tahoma'),local('Segoe UI'),local('Arial'),local('Geeza Pro'),local('Al Nile'),local('Noto Sans Arabic'),local('Noto Naskh Arabic'),local('Droid Arabic Naskh'),local('Roboto'),local('DejaVu Sans'),local('Liberation Sans'),local('Helvetica');unicode-range:U+0660-0669, U+06F0-06F9;}
 
 /* ================= Vatrina design v2 (type + organization layer) ================= */
 :root{
