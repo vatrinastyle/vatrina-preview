@@ -45,13 +45,16 @@
   }
 
   function copyText(text) {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      return navigator.clipboard.writeText(text).then(
-        function () { return true; },
-        function () { return legacyCopy(text); }
+    if (!navigator.clipboard || !navigator.clipboard.writeText) return Promise.resolve(legacyCopy(text));
+    return new Promise(function (resolve) {
+      var settled = false;
+      var finish = function (ok) { if (settled) return; settled = true; resolve(ok); };
+      var timer = setTimeout(function () { finish(legacyCopy(text)); }, 700);
+      navigator.clipboard.writeText(text).then(
+        function () { clearTimeout(timer); finish(true); },
+        function () { clearTimeout(timer); finish(legacyCopy(text)); }
       );
-    }
-    return Promise.resolve(legacyCopy(text));
+    });
   }
 
   function titleFor(btn) {
