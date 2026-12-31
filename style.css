@@ -458,3 +458,18 @@ body{background:#fdfcfb}
   .detail-copy .order-box{position:static;border:0;background:none;padding:0}
 }
 @media(min-width:1100px){.catalog{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* --- نسخ / مشاركة رابط المنتج --- */
+.card{position:relative}
+.copybtn{font-family:var(--f-body,Tajawal);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;-webkit-tap-highlight-color:transparent}
+.card>.copybtn{position:absolute;z-index:3;top:6px;inset-inline-end:6px;padding:4px 8px;border-radius:999px;background:rgba(255,255,255,.95);border:1px solid rgba(104,39,67,.14);color:var(--accent);font-size:10.5px;line-height:1;box-shadow:0 1px 4px rgba(0,0,0,.10);transition:transform .12s ease,background .15s ease}
+.card>.copybtn:hover{background:#fff}
+.card>.copybtn:active{transform:scale(.95)}
+.card>.copybtn svg{width:11px;height:11px;flex:0 0 auto}
+.detail .order-box{display:flex;gap:.55rem;align-items:center}
+.detail .order-box a.button{flex:1 1 auto;width:auto;min-width:0}
+.detail .order-box .copybtn{flex:0 0 auto;min-height:48px;border-radius:12px;background:#fff;border:1px solid var(--line);color:var(--accent);padding:0 1rem;font-size:.84rem;white-space:nowrap}
+.detail .order-box .copybtn svg{width:14px;height:14px;flex:0 0 auto}
+.vc-toast{position:fixed;z-index:90;inset-inline:0;margin-inline:auto;width:max-content;max-width:min(92vw,26rem);bottom:calc(1.1rem + env(safe-area-inset-bottom));background:#2b2124;color:#fff;font-family:var(--f-body,Tajawal);font-size:.86rem;line-height:1.5;padding:.55rem .95rem;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.22);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s ease,transform .2s ease;text-align:center;word-break:break-all}
+.vc-toast.on{opacity:1;transform:none}
+@media (max-width:860px){html.vc-detail .vc-toast{bottom:calc(5.2rem + env(safe-area-inset-bottom))}}

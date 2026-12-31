@@ -279,8 +279,12 @@
       return '<button type="button" class="sw' + (i === 0 ? ' on' : '') + '" data-vi="' + i + '" aria-pressed="' + (i === 0) + '" aria-label="' + esc(v.name) + '"></button>';
     }).join('') + '</div><p class="vname">اللون: ' + esc(vs[0].name) + '</p>';
   };
+  var COPY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"></rect><path d="M5.6 15H4.7A1.7 1.7 0 0 1 3 13.3V4.7A1.7 1.7 0 0 1 4.7 3h8.6A1.7 1.7 0 0 1 15 4.7v.9"></path></svg>';
+  var copyBtn = function (p) {
+    return '<button type="button" class="copybtn" data-copy="p/' + esc(p.slug) + '.html" title="انسخ الرابط" aria-label="انسخ الرابط — رابط المنتج">' + COPY_ICON + '<span>انسخ الرابط</span></button>';
+  };
   var cardHtml = function (p) {
-    return '<article class="card" data-slug="' + esc(p.slug) + '"><a href="p/' + esc(p.slug) + '.html"><div class="product-image">' + (p.badge ? '<span class="new-tag">' + esc(p.badge) + '</span>' : '') + '<img src="' + esc(img(p.photo)) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async"></div><div class="card-copy">' + (p.price ? '<bdi class="price">' + esc(p.price) + '</bdi>' : '') + '<h3>' + esc(p.name) + '</h3><span class="go">شوفي القطعة</span></div></a>' + dots(p) + '</article>';
+    return '<article class="card" data-slug="' + esc(p.slug) + '"><a href="p/' + esc(p.slug) + '.html"><div class="product-image">' + (p.badge ? '<span class="new-tag">' + esc(p.badge) + '</span>' : '') + '<img src="' + esc(img(p.photo)) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async"></div><div class="card-copy">' + (p.price ? '<bdi class="price">' + esc(p.price) + '</bdi>' : '') + '<h3>' + esc(p.name) + '</h3><span class="go">شوفي القطعة</span></div></a>' + dots(p) + copyBtn(p) + '</article>';
   };
   var waAsk = function (s) { return 'https://wa.me/' + WA + '?text=' + encodeURIComponent('عايزة أعرف المتاح في ' + s); };
   var soon = function (s) {
