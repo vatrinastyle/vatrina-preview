@@ -75,7 +75,8 @@ const rawShell = readFileSync(new URL('../index.html', import.meta.url), 'utf8')
 const VER = createHash('sha1').update(rawShell.replace(/\?v=[a-f0-9]+/g, ''))
   .update(JSON.stringify(doc.products))
   .update(readFileSync(new URL('../style.css', import.meta.url)))
-  .update(readFileSync(new URL('../v4.js', import.meta.url))).digest('hex').slice(0, 8);
+  .update(readFileSync(new URL('../v4.js', import.meta.url)))
+  .update(readFileSync(new URL('../share.js', import.meta.url))).digest('hex').slice(0, 8);
 const stamp = h => h.replace(/(src|href)="(?!https?:)([^"?]+\.(?:js|css))(\?v=[^"]*)?"/g, (m, a, b) => a + '="' + b + '?v=' + VER + '"');
 const shell = stamp(rawShell);
 if (shell !== rawShell) writeFileSync(new URL('../index.html', import.meta.url), shell);
