@@ -2,6 +2,9 @@
 (function () {
   'use strict';
 
+  var IDLE = 'انسخ الرابط';
+  var DONE = 'اتنسخ الرابط';
+
   function urlFor(rel) {
     try { return new URL(rel || '', document.baseURI).href; } catch (e) { return location.href; }
   }
@@ -46,6 +49,19 @@
     });
   }
 
+  /* التأكيد بيظهر على الزرار نفسه — مفيش أي حاجة بتتغطى على الشاشة */
+  function flash(btn) {
+    var span = btn.querySelector('span');
+    if (!span) return;
+    btn.classList.add('is-copied');
+    span.textContent = DONE;
+    clearTimeout(btn._vcT);
+    btn._vcT = setTimeout(function () {
+      btn.classList.remove('is-copied');
+      span.textContent = IDLE;
+    }, 1900);
+  }
+
   document.addEventListener('click', function (e) {
     var btn = e.target && e.target.closest ? e.target.closest('.copybtn') : null;
     if (!btn) return;
@@ -53,11 +69,12 @@
     e.stopPropagation();
     var url = urlFor(btn.getAttribute('data-copy'));
     copyText(url).then(function (ok) {
-      toast(ok ? 'اتنسخ الرابط' : url, ok ? 1900 : 5200);
+      if (ok) flash(btn);
+      else toast(url, 5200);
     });
   }, true);
 
   if (document.querySelector('.detail')) document.documentElement.classList.add('vc-detail');
 
-  window.VC = { copy: copyText, urlFor: urlFor, toast: toast };
+  window.VC = { copy: copyText, urlFor: urlFor, toast: toast, flash: flash };
 })();
